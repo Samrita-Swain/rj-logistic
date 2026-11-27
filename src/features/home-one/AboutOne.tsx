@@ -4,7 +4,7 @@ import React from 'react';
 import AboutOneShape1 from '@/assets/images/shapes/about-one-shape-1.png';
 import AboutOneShape2 from '@/assets/images/shapes/about-one-shape-2.png';
 import AboutOneAuthorSign from '@/assets/images/resources/about-one-author-sign.png';
-import AboutOneImg1 from '@/assets/images/resources/about-one-img-1.jpg';
+import AboutOneImg1 from '@/assets/images/resources/RJ-about.webp';
 import AboutOneReviewImg11 from '@/assets/images/resources/about-one-review-img-1-1.jpg';
 import AboutOneReviewImg12 from '@/assets/images/resources/about-one-review-img-1-2.jpg';
 import AboutOneReviewImg13 from '@/assets/images/resources/about-one-review-img-1-3.jpg';

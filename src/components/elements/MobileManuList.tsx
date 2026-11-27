@@ -47,9 +47,9 @@ const MobileManuList: React.FC = () => {
             <li className="dropdown">
                 <a href="#" className={`${isHome || findLocation(homeList) ? "expanded" : ""}`}>
                     Home
-                    <button className={`${isHome ? "expanded" : ""}`} onClick={handleHome} > <i className="fa fa-angle-down"></i></button>
+                    {/* <button className={`${isHome ? "expanded" : ""}`} onClick={handleHome} > <i className="fa fa-angle-down"></i></button> */}
                 </a>
-                <ul className="shadow-box" style={{ display: `${isHome ? "block" : "none"}` }}>
+                {/* <ul className="shadow-box" style={{ display: `${isHome ? "block" : "none"}` }}>
                     {
                         homeList.map((Item: MenuItem) => (
                             <motion.li
@@ -66,12 +66,12 @@ const MobileManuList: React.FC = () => {
                             </motion.li>
                         ))
                     }
-                </ul>
+                </ul> */}
             </li>
             <li className={`${currentPath === "/about" ? "current" : ""}`} onClick={closeMobileManu}>
-                <Link href="/about">About Us</Link>
+                <Link href="#">About Us</Link>
             </li>
-            <li className="dropdown">
+            {/* <li className="dropdown">
                 <a href="#" className={`${isPages || findLocation(pagesList) ? "expanded" : ""}`}>
                     Pages
                     <button onClick={handlePages} className={`${isPages ? "expanded" : ""}`} > <i className="fa fa-angle-down"></i></button>
@@ -94,13 +94,13 @@ const MobileManuList: React.FC = () => {
                         ))
                     }
                 </ul>
-            </li>
+            </li> */}
             <li className="dropdown">
                 <a href="#" className={`${isServices || findLocation(servicesList) ? "expanded" : ""}`}>
                     Services
-                    <button className={`${isServices ? "expanded" : ""}`} onClick={handleServices} > <i className="fa fa-angle-down"></i></button>
+                    {/* <button className={`${isServices ? "expanded" : ""}`} onClick={handleServices} > <i className="fa fa-angle-down"></i></button> */}
                 </a>
-                <ul className="shadow-box" style={{ display: `${isServices ? "block" : "none"}` }}>
+                {/* <ul className="shadow-box" style={{ display: `${isServices ? "block" : "none"}` }}>
                     {
                         servicesList.map((Item: MenuItem) => (
                             <motion.li
@@ -117,9 +117,9 @@ const MobileManuList: React.FC = () => {
                             </motion.li>
                         ))
                     }
-                </ul>
+                </ul> */}
             </li>
-            <li className="dropdown">
+            {/* <li className="dropdown">
                 <a href="#" className={`${isShop || findLocation(shopList) ? "expanded" : ""}`}>
                     Shop
                     <button className={`${isShop ? "expanded" : ""}`} onClick={handleShop} > <i className="fa fa-angle-down"></i></button>
@@ -143,8 +143,8 @@ const MobileManuList: React.FC = () => {
                         ))
                     }
                 </ul>
-            </li>
-            <li className="dropdown">
+            </li> */}
+            {/* <li className="dropdown">
                 <a href="#" className={`${isBlog || findLocation(blogList) ? "expanded" : ""}`}>
                     Blog
                     <button className={`${isBlog ? "expanded" : ""}`} onClick={handleBlog} > <i className="fa fa-angle-down"></i></button>
@@ -167,9 +167,9 @@ const MobileManuList: React.FC = () => {
                         ))
                     }
                 </ul>
-            </li>
+            </li> */}
             <li className={`${currentPath === "/contact" ? "current" : ""}`} onClick={closeMobileManu}>
-                <Link href="/contact">Contact</Link>
+                <Link href="#">Contact</Link>
             </li>
         </ul>
     );

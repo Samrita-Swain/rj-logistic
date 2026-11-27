@@ -8362,7 +8362,7 @@ Error Page
 .faq-one__img-box {
   position: relative;
   display: block;
-  margin-right: 252px;
+  margin-right: 140px;
 }
 
 .faq-one__img {
@@ -16734,7 +16734,7 @@ Product Description
 }
 
 .skill-one__bg {
-  background-image: url("../images/backgrounds/skill-one-bg.jpg");
+  background-image: url("../images/backgrounds/whyus.webp");
   position: absolute;
   top: 0;
   right: 0;

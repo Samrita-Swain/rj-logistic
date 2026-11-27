@@ -1,7 +1,7 @@
 "use client";
 import { useState } from 'react';
 import { motion } from 'framer-motion'
-import FaqOneImg1 from '@/assets/images/resources/faq-one-img-1.jpg';
+import FaqOneImg1 from '@/assets/images/resources/faq-img.webp';
 import Image from 'next/image';
 import TextAnimation from '@/components/elements/TextAnimation';
 import CounterUp from '@/components/elements/CounterUp';

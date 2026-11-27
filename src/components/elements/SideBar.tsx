@@ -1,7 +1,7 @@
 "use client";
 
 import React from 'react';
-import logo from "@/assets/images/resources/logo-2.png"
+import logo from "@/assets/images/resources/rj-logo.png"
 import useTransportContext from '../context/useTransportContext';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -31,7 +31,7 @@ const SideBar: React.FC = () => {
                                 </div>
                                 <div className="content-box">
                                     <h4>About Us</h4>
-                                    <p>Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt ut labore et magna aliqua.</p>
+                                    <p>RJ Logistic is a trusted name in the logistics and transport industry, offering reliable and efficient services across India. With over 20+ years of experience, we are committed to ensuring your goods are delivered safely and on time.</p>
                                 </div>
                                 <div className="form-inner">
                                     <h4>Get a free quote</h4>

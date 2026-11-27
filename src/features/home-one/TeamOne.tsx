@@ -1,17 +1,18 @@
 
 "use client";
 
-import Team11 from "@/assets/images/team/team-1-1.jpg";
-import Team12 from "@/assets/images/team/team-1-2.jpg";
-import Team13 from "@/assets/images/team/team-1-3.jpg";
-import Team14 from "@/assets/images/team/team-1-4.jpg";
+import Team11 from "@/assets/images/team/Mr.Arun-Jaiswal.webp";
+import Team12 from "@/assets/images/team/Mrs.Jyoti-Jaiswal.webp";
+import Team13 from "@/assets/images/team/Sangram-Sahoo.webp";
+import Team14 from "@/assets/images/team/SajadYousuf.webp";
+import Team15 from "@/assets/images/team/BabanParida.webp";
 
 import TextAnimation from "@/components/elements/TextAnimation";
 import Image, { StaticImageData } from "next/image";
 import Link from "next/link";
 
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination, Autoplay } from "swiper/modules";
+import { Pagination, Autoplay } from "swiper/modules";
 
 type SocialLink = {
     id: number;
@@ -80,7 +81,7 @@ const teamMembersData: TeamMember[] = [
         id: 5,
         name: "Baban Parida",
         role: "Senior Manager - Finance & Accounts",
-        image: Team14,
+        image: Team15,
         socials: [
             { id: 1, icon: "fab fa-facebook-f", url: "#" },
             { id: 2, icon: "fab fa-twitter", url: "#" },
@@ -88,30 +89,30 @@ const teamMembersData: TeamMember[] = [
             { id: 4, icon: "fab fa-instagram", url: "#" },
         ],
     },
-    {
-        id: 6,
-        name: "Manish Jaiswal",
-        role: "Logistic Manager",
-        image: Team14,
-        socials: [
-            { id: 1, icon: "fab fa-facebook-f", url: "#" },
-            { id: 2, icon: "fab fa-twitter", url: "#" },
-            { id: 3, icon: "fab fa-pinterest-p", url: "#" },
-            { id: 4, icon: "fab fa-instagram", url: "#" },
-        ],
-    },
-    {
-        id: 7,
-        name: "Pranaya Kumar Ghana",
-        role: "Logistic Manager",
-        image: Team14,
-        socials: [
-            { id: 1, icon: "fab fa-facebook-f", url: "#" },
-            { id: 2, icon: "fab fa-twitter", url: "#" },
-            { id: 3, icon: "fab fa-pinterest-p", url: "#" },
-            { id: 4, icon: "fab fa-instagram", url: "#" },
-        ],
-    },
+    // {
+    //     id: 6,
+    //     name: "Manish Jaiswal",
+    //     role: "Logistic Manager",
+    //     image: Team14,
+    //     socials: [
+    //         { id: 1, icon: "fab fa-facebook-f", url: "#" },
+    //         { id: 2, icon: "fab fa-twitter", url: "#" },
+    //         { id: 3, icon: "fab fa-pinterest-p", url: "#" },
+    //         { id: 4, icon: "fab fa-instagram", url: "#" },
+    //     ],
+    // },
+    // {
+    //     id: 7,
+    //     name: "Pranaya Kumar Ghana",
+    //     role: "Logistic Manager",
+    //     image: Team14,
+    //     socials: [
+    //         { id: 1, icon: "fab fa-facebook-f", url: "#" },
+    //         { id: 2, icon: "fab fa-twitter", url: "#" },
+    //         { id: 3, icon: "fab fa-pinterest-p", url: "#" },
+    //         { id: 4, icon: "fab fa-instagram", url: "#" },
+    //     ],
+    // },
 ];
 
 export default function TeamOne() {

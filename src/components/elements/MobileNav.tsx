@@ -1,7 +1,7 @@
 "use client";
 import React from 'react';
 import useTransportContext from '../context/useTransportContext';
-import Logo from "@/assets/images/resources/logo-3.png"
+import Logo from "@/assets/images/resources/rj-logo.png"
 import MobileManuList from './MobileManuList';
 import SinglePageManuList from '../menu/SinglePageManuList';
 import { usePathname } from 'next/navigation';
@@ -37,11 +37,11 @@ const MobileNav: React.FC = () => {
                 <ul className="mobile-nav__contact list-unstyled">
                     <li>
                         <i className="fa fa-envelope"></i>
-                        <a href="mailto:needhelp@packageName__.com">needhelp@gorent.com</a>
+                        <a href="mailto:rj@rjlogistic.com">rj@rjlogistic.com</a>
                     </li>
                     <li>
                         <i className="fas fa-phone"></i>
-                        <a href="tel:666-888-0000">666 888 0000</a>
+                        <a href="tel:+91 7077730673">+91 7077730673</a>
                     </li>
                 </ul>
                 <div className="mobile-nav__top">
