@@ -38,15 +38,7 @@ const testimonialsData: TestimonialItem[] = [
             "Open gathering they are nights brings living abundantly cent that may be wonor wasinton created shell first two beginning beast all airot you ando divide subdue one herb light",
         rating: 5,
     },
-    {
-        id: 3,
-        image: Testimonial11,
-        name: "Adam Smith",
-        designation: "Senior Marketing Manager",
-        message:
-            "Open gathering they are nights brings living abundantly cent that may be wonor wasinton created shell first two beginning beast all airot you ando divide subdue one herb light",
-        rating: 5,
-    },
+   
 ];
 interface ThumbItem {
     id: number;
