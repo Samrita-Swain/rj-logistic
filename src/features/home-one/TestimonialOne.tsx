@@ -1,11 +1,9 @@
 "use client";
 
-import Testimonial11 from '@/assets/images/testimonial/testimonial-1-1.jpg';
-import Testimonial12 from '@/assets/images/testimonial/testimonial-1-2.jpg';
-import Testimonial13 from '@/assets/images/testimonial/testimonial-1-3.jpg';
-import TestimonialOneThamb11 from '@/assets/images/testimonial/testimonial-one-thamb-1-1.jpg';
-import TestimonialOneThamb12 from '@/assets/images/testimonial/testimonial-one-thamb-1-2.jpg';
-import TestimonialOneThamb13 from '@/assets/images/testimonial/testimonial-one-thamb-1-3.jpg';
+import Testimonial11 from '@/assets/images/testimonial/user-01.webp';
+import Testimonial12 from '@/assets/images/testimonial/user-02.webp';
+import TestimonialOneThamb11 from '@/assets/images/testimonial/user-01.webp';
+import TestimonialOneThamb12 from '@/assets/images/testimonial/user-02.webp';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, Navigation } from 'swiper/modules';
 import type { Swiper as SwiperType } from 'swiper';
@@ -42,7 +40,7 @@ const testimonialsData: TestimonialItem[] = [
     },
     {
         id: 3,
-        image: Testimonial13,
+        image: Testimonial11,
         name: "Adam Smith",
         designation: "Senior Marketing Manager",
         message:
@@ -57,10 +55,10 @@ interface ThumbItem {
 const thumbItems: ThumbItem[] = [
     { id: 10, image: TestimonialOneThamb11 },
     { id: 20, image: TestimonialOneThamb12 },
-    { id: 30, image: TestimonialOneThamb13 },
+    { id: 30, image: TestimonialOneThamb11 },
     { id: 40, image: TestimonialOneThamb11 },
     { id: 50, image: TestimonialOneThamb12 },
-    { id: 60, image: TestimonialOneThamb13 },
+    { id: 60, image: TestimonialOneThamb11 },
 ]
 
 export default function TestimonialOne() {
