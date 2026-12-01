@@ -1402,11 +1402,11 @@ xs sidebar
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 40px;
-  width: 40px;
+  height: 30px;
+  width: 30px;
   border: 1px solid rgba(var(--tanspot-white-rgb), .40);
   border-radius: 5px;
-  font-size: 15px;
+  font-size: 12px;
   color: var(--tanspot-white);
   background-color: transparent;
   overflow: hidden;
