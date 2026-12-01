@@ -26,7 +26,7 @@ const servicesData: ServiceItemTwo[] = [
         iconClass: "icon-worldwide-shipping",
         title: "Bulk Load Transportation",
         path: "#",
-        text: "We specialize in the efficient transport of bulk commodities such as minerals, raw materials, and aggregates. With a strong fleet and a focus on safety and timeliness, RJ Logistic ensures uninterrupted supply chain support for key industries like construction, mining, and manufacturing."
+        text: "We specialize in the efficient transport of bulk commodities such as minerals, raw materials..."
     },
     {
         id: 2,
@@ -34,7 +34,7 @@ const servicesData: ServiceItemTwo[] = [
         iconClass: "icon-shipment",
         title: "Full Truck Load (FTL) Services",
         path: "#",
-        text: "Our FTL solutions offer dedicated truck space for your cargo, ensuring security, speed, and reduced handling. Trusted by leading manufacturers and distributors, RJ Logistic delivers pan-India FTL services with precise route planning and digital tracking."
+        text: "Our FTL solutions offer dedicated truck space for your cargo, ensuring security, speed, and..."
     },
     {
         id: 3,
@@ -42,7 +42,7 @@ const servicesData: ServiceItemTwo[] = [
         iconClass: "icon-delivery-man",
         title: "Dedicated Fleet & Route Services",
         path: "/track-transport",
-        text: "For clients with consistent transportation needs, we offer dedicated fleet services to ensure brand visibility, guaranteed availability, and consistent delivery performance. Whether it’s factory-to-warehouse or point-to-point delivery, RJ Logistic provides a seamless, scalable model tailored to your routes."
+        text: "For clients with consistent transportation needs, we offer dedicated fleet services to..."
     },
     {
         id: 4,
@@ -50,7 +50,7 @@ const servicesData: ServiceItemTwo[] = [
         iconClass: "icon-truck",
         title: "Multimodal Transportation",
         path: "#",
-        text: "RJ Logistic provides flexible and efficient logistics solutions through integrated transportation modes to meet diverse cargo requirements across India. With FTL, LTL, and ODC shipment options, GPS-enabled dedicated fleets, and seamless land and rail transportation, we ensure reliable and efficient cargo movement with extensive Pan-India coverage."
+        text: "RJ Logistic provides flexible and efficient logistics solutions through integrated transportation..."
     },
     {
         id: 5,
@@ -58,7 +58,7 @@ const servicesData: ServiceItemTwo[] = [
         iconClass: "icon-shipment",
         title: "Express Cargo",
         path: "/track-transport",
-        text: "RJ Logistic offers time-sensitive delivery solutions through optimized routes and real-time cargo tracking to ensure fast, reliable, and secure transportation. We provide cost-effective logistics services, convenient door-to-door pickup and delivery, continuous shipment visibility, and the fastest available transportation modes to destinations worldwide."
+        text: "RJ Logistic offers time-sensitive delivery solutions through optimized routes and real-time..."
     },
 ];
 
