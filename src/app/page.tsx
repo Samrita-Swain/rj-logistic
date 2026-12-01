@@ -18,6 +18,8 @@ import TestimonialOne from '@/features/home-one/TestimonialOne';
 import VideoOne from '@/features/home-one/VideoOne';
 import WhyChooseOne from '@/features/home-one/WhyChooseOne';
 import React from 'react';
+import ServicesTwo from '@/features/home-one/ServicesTwo';
+import TestimonialTwo from '@/features/home-one/TestimonialTwo';
 
 const page = () => {
   return (
@@ -25,15 +27,17 @@ const page = () => {
       <HeaderOne />
       <BannerOne />
       <AboutOne />
-      <SlidingTextOne />
-      <ServicesOne />
+      {/* <SlidingTextOne /> */}
+      <ServicesTwo />
+      {/* <ServicesOne /> */}
       <SkillOne />
       {/* <ProjectOne /> */}
       
       <ProcessOne />
-      <TestimonialOne />
+      <TestimonialTwo />
+      {/* <TestimonialOne /> */}
       {/* <WhyChooseOne /> */}
-      <CounterOne />
+      {/* <CounterOne /> */}
       {/* <VideoOne /> */}
       <TeamOne />
       <FaqOne />

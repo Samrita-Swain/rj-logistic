@@ -1,7 +1,7 @@
 "use client";
 import { useState } from 'react';
 import { motion } from 'framer-motion'
-import FaqOneImg1 from '@/assets/images/resources/faq-img.webp';
+import FaqOneImg1 from '@/assets/images/resources/rj-faq.webp';
 import Image from 'next/image';
 import TextAnimation from '@/components/elements/TextAnimation';
 import CounterUp from '@/components/elements/CounterUp';
@@ -24,15 +24,9 @@ export default function FaqOne() {
                         <div className="faq-one__left">
                             <div className="section-title text-left sec-title-animation animation-style2">
                                 <div className="section-title__tagline-box">
-                                    <span className="section-title__tagline-border"></span>
-                                    <div className="section-title__shape-1">
-                                        <i className="fas fa-plane"></i>
-                                    </div>
+                                    
                                     <h6 className="section-title__tagline">Our Faqs</h6>
-                                    <span className="section-title__tagline-border"></span>
-                                    <div className="section-title__shape-2">
-                                        <i className="fas fa-plane"></i>
-                                    </div>
+                                   
                                 </div>
                                 <h3 className="section-title__title">
                                     <TextAnimation animationStyle="style2">
@@ -44,12 +38,7 @@ export default function FaqOne() {
                                 <div className="faq-one__img">
                                     <Image src={FaqOneImg1} width={378} height={378} alt='Image' />
                                 </div>
-                                <div className="faq-one__experience-box">
-                                    <div className="faq-one__experience-year">
-                                        <h2  ><CounterUp ending={20} /></h2>
-                                    </div>
-                                    <p className="faq-one__experience-text">Year of <br /> experience</p>
-                                </div>
+                                
                             </div>
                         </div>
                     </div>

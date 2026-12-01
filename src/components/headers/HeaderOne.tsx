@@ -66,7 +66,7 @@ const HeaderOne: React.FC = () => {
             </div>
             <nav className="main-menu">
                 <div className="main-menu__wrapper">
-                    <div className="main-menu__wrapper-inner">
+                    <div className="main-menu__wrapper-inner container">
                         <div className="main-menu__left">
                             <div className="main-menu__logo">
                                 <Link href="#"><Image src={logoOne} width={170} height={40} alt="Logo" /></Link>

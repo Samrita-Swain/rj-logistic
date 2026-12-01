@@ -49,17 +49,9 @@ export default function SkillOne() {
 
                                 <div className="section-title text-left sec-title-animation animation-style1">
                                     <div className="section-title__tagline-box">
-                                        <span className="section-title__tagline-border"></span>
-                                        <div className="section-title__shape-1">
-                                            <i className="fas fa-plane"></i>
-                                        </div>
                                         <h6 className="section-title__tagline">
                                             WHY CHOOSE US
                                         </h6>
-                                        <span className="section-title__tagline-border"></span>
-                                        <div className="section-title__shape-2">
-                                            <i className="fas fa-plane"></i>
-                                        </div>
                                     </div>
 
                                     <h3 className="section-title__title">
@@ -89,7 +81,7 @@ export default function SkillOne() {
                                                 value={bar.value}
                                             />
 
-                                            <p className="skill-one__progress-description">
+                                            <p className="skill-one__progress-description mb-4">
                                                 {bar.description}
                                             </p>
                                         </div>

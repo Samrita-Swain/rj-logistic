@@ -1129,7 +1129,7 @@ xs sidebar
   outline: none !important;
   background-color: var(--tanspot-base);
   color: var(--tanspot-white);
-  font-size: 17px;
+  font-size: 15px;
   line-height: 17px;
   font-weight: 600;
   padding: 5px 30px 5px;
@@ -1318,7 +1318,7 @@ xs sidebar
 }
 
 .main-menu__contact-list li .icon i {
-  font-size: 18px;
+  font-size: 16px;
   color: var(--tanspot-white);
   position: relative;
   display: inline-block;
@@ -1329,7 +1329,7 @@ xs sidebar
 }
 
 .main-menu__contact-list li .text p {
-  font-size: 16px;
+  font-size: 13px;
   font-weight: 400;
   color: var(--tanspot-white);
   line-height: 16px;
@@ -1463,7 +1463,7 @@ xs sidebar
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  padding: 0 55px;
+  /* padding: 0 55px; */
 }
 
 .main-menu__left {
@@ -1499,7 +1499,7 @@ xs sidebar
 .main-menu__logo {
   position: relative;
   display: block;
-  padding: 25px 0;
+  /* padding: 25px 0; */
   padding-right: 60px;
   z-index: 1;
 }
@@ -3487,14 +3487,56 @@ xs sidebar
 /*==============================================
     Banner One
 ===============================================*/
+
 .banner-one {
-  position: relative;
-  display: block;
-  background-color: var(--tanspot-black);
-  padding: 182px 0 180px;
-  overflow: hidden;
-  z-index: 5;
+    position: relative;
+    display: block;
+    background-color: #000;
+    padding: 110px 0;
+    overflow: hidden;
+    z-index: 5;
 }
+
+/* Background Video */
+.banner-one__video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+
+/* Black Overlay */
+.banner-one__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Pattern */
+.banner-one__pattern {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* Banner Content */
+.banner-one .container {
+    position: relative;
+    z-index: 3;
+}
+
+.banner-one__content-box {
+    position: relative;
+    z-index: 3;
+}
+
 
 .banner-one__pattern {
   background-image: url("../images/shapes/banner-ong-pattern.png");
@@ -3545,7 +3587,7 @@ xs sidebar
 .banner-one__sub-title {
   position: relative;
   display: block;
-  font-size: 20px;
+  font-size: 16px;
   color: var(--tanspot-base);
   font-weight: 600;
   line-height: 1em;
@@ -3554,7 +3596,7 @@ xs sidebar
 }
 
 .banner-one__title {
-  font-size: 80px;
+  font-size: 50px;
   color: var(--tanspot-white);
   font-weight: 600;
   text-transform: uppercase;
@@ -3568,7 +3610,7 @@ xs sidebar
 }
 
 .banner-one__text {
-  font-size: 18px;
+  font-size: 15px;
   color: rgba(var(--tanspot-white-rgb), .70);
   font-weight: 500;
 }
@@ -4036,7 +4078,7 @@ xs sidebar
 .about-one {
   position: relative;
   display: block;
-  padding: 120px 0px 0px;
+  padding: 70px 0px;
   z-index: 1;
 }
 
@@ -4639,6 +4681,7 @@ xs sidebar
   border-radius: var(--tanspot-bdr-radius);
   content: "";
   z-index: -1;
+  inset: -2px !important;
 }
 
 .about-two__img img {
@@ -4655,7 +4698,7 @@ xs sidebar
 .about-two__img-two img {
   width: auto;
   border-radius: var(--tanspot-bdr-radius);
-  border: 10px solid var(--tanspot-base);
+  border: 2px solid var(--tanspot-base);
 }
 
 .about-two__counter {
@@ -8362,7 +8405,7 @@ Error Page
 .faq-one__img-box {
   position: relative;
   display: block;
-  margin-right: 140px;
+  /* margin-right: 140px; */
 }
 
 .faq-one__img {
@@ -10864,7 +10907,7 @@ Error Page
 .process-one {
   position: relative;
   display: block;
-  padding: 120px 0 90px;
+  padding: 70px 0;
   background-color: var(--tanspot-primary);
   counter-reset: count;
   z-index: 1;
@@ -12305,7 +12348,7 @@ Services Two
 .services-two {
   position: relative;
   display: block;
-  padding: 120px 0 120px;
+  padding: 70px 0;
   z-index: 1;
 }
 
@@ -16727,7 +16770,7 @@ Product Description
 .skill-one {
   position: relative;
   display: block;
-  padding: 120px 0 120px;
+  padding: 70px 0;
   background-color: var(--tanspot-primary);
   overflow: hidden;
   z-index: 1;
@@ -17462,6 +17505,7 @@ Sliding Text One
   align-items: center;
   justify-content: space-between;
   padding: 35px 25px 26px;
+  height: 130px;
 }
 
 .team-one__content::before {
@@ -17511,7 +17555,7 @@ Sliding Text One
 }
 
 .team-one__sub-title {
-  font-size: 17px;
+  font-size: 15px;
   line-height: 27px;
   -webkit-transition: all 500ms ease;
   transition: all 500ms ease;
@@ -18657,7 +18701,7 @@ Sliding Text One
 .testimonial-two {
   position: relative;
   display: block;
-  padding: 120px 0 120px;
+  padding: 70px 0;
   z-index: 1;
 }
 
@@ -20481,6 +20525,12 @@ Why Choose Two
   overflow: visible;
 }
 
+
+.main-menu__logo img{
+  width: 200px;
+  height: auto;
+  padding: 5px;
+}
 
 
 

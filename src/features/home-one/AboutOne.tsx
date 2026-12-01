@@ -1,9 +1,12 @@
 "use client";
 
 import React from 'react';
-import AboutOneShape1 from '@/assets/images/shapes/about-one-shape-1.png';
-import AboutOneShape2 from '@/assets/images/shapes/about-one-shape-2.png';
-import AboutOneAuthorSign from '@/assets/images/resources/about-one-author-sign.png';
+import AboutTwoShape1 from '@/assets/images/shapes/about-two-shape-1.png';
+import AboutTwoShape2 from '@/assets/images/shapes/about-two-shape-2.png';
+import AboutTwoShape3 from '@/assets/images/shapes/about-two-shape-3.png';
+import AboutTwoShape4 from '@/assets/images/shapes/about-two-shape-4.png';
+import AboutTwoImg1 from '@/assets/images/resources/rj-01.png';
+import AboutTwoImg2 from '@/assets/images/resources/rj-02.webp';
 import AboutOneImg1 from '@/assets/images/resources/RJ-about.webp';
 import AboutOneReviewImg11 from '@/assets/images/testimonial/user-01.webp';
 import AboutOneReviewImg12 from '@/assets/images/testimonial/user-02.webp';
@@ -24,112 +27,52 @@ const AboutOne: React.FC = () => {
             <div className="container">
                 <div className="row">
                     <div className="col-xl-6">
-                        <div className="about-one__left">
-                            <FadeInAdvanced
-                                variant={'slideInLeft'}
-                                delay={100}
-                                duration={2500}
-                            >
-                                <div className="about-one__img-box">
-                                    <div className="about-one__img">
-                                        <Image src={AboutOneImg1} style={{ width: "100%", height: "auto" }} alt='' />
-                                    </div>
-                                    <div className="about-one__review-and-experience-box">
-                                        <div className="about-one__review-box">
-                                            <ul className="list-unstyled about-one__review-list">
-                                                <li>
-                                                    <div className="about-one__review-img">
-                                                        <Image src={AboutOneReviewImg11} width={54} height={54} alt='about' />
-                                                    </div>
-                                                </li>
-                                                <li>
-                                                    <div className="about-one__review-img">
-                                                        <Image src={AboutOneReviewImg12} width={54} height={54} alt='about' />
-                                                    </div>
-                                                </li>
-                                                <li>
-                                                    <div className="about-one__review-img">
-                                                        <Image src={AboutOneReviewImg13} width={54} height={54} alt='about' />
-                                                    </div>
-                                                </li>
-                                                <li>
-                                                    <div className="about-one__review-img">
-                                                        <Image src={AboutOneReviewImg14} width={54} height={54} alt='about' />
-                                                    </div>
-                                                </li>
-                                            </ul>
-                                            <div className="about-one__review-star">
-                                                <span className="fas fa-star"></span>
-                                                <span className="fas fa-star"></span>
-                                                <span className="fas fa-star"></span>
-                                                <span className="fas fa-star"></span>
-                                                <span className="fas fa-star"></span>
-                                            </div>
-                                            <p className="about-one__review-text">Clients 4.8 (3,567 Reviews)</p>
+                            <div className="about-two__left">
+                                <FadeInAdvanced
+                                    variant={'slideInLeft'}
+                                    delay={100}
+                                    duration={2500}
+                                >
+                                    <div className="about-two__img-box">
+                                        <div className="about-two__img">
+                                            <Image src={AboutTwoImg1} width={350} height={330} alt='' />
                                         </div>
-                                        <div className="about-one__experience-box">
-                                            <div className="about-one__experience-count">
-                                                <h3  ><CounterUp ending={20} /></h3>
-                                                <span>+</span>
-                                            </div>
-                                            <p className="about-one__experience-count-text">Years Of <br /> Experience</p>
+                                        <div className="about-two__img-two">
+                                            <Image src={AboutTwoImg2} width={382} height={360} alt='' />
                                         </div>
-                                        <div className="about-one__video-link">
-                                            <a href="#" className="video-popup" onClick={(e) => handleVideoClick(e, `https://www.youtube.com/watch?v=rbFoRH2deeY`)}>
-                                                <div className="about-one__video-icon">
-                                                    <span className="fa fa-play"></span>
-                                                    <i className="ripple"></i>
-                                                </div>
-                                            </a>
-                                            <h4 className="about-one__video-title">Watch Video</h4>
+                                        <div className="about-two__counter">
+                                            <div className="shape1"><Image src={AboutTwoShape1} width={129} height={130} alt='' /> </div>
+                                            <div className="count-text-box count-box">
+                                                <h2   ><CounterUp ending={20} duration={1500} /></h2>
+                                                <span className="plus">+</span>
+                                            </div>
+
+                                            <p>Years Of <br />
+                                                Experience</p>
+                                        </div>
+                                        <div className="about-two__shape-2 float-bob-x">
+                                            <Image src={AboutTwoShape2} width={67} height={102} alt='shape' />
+                                        </div>
+                                        <div className="about-two__shape-3">
+                                            <Image src={AboutTwoShape3} width={111} height={174} alt='shape' />
+                                        </div>
+                                        <div className="about-two__shape-4 float-bob-y">
+                                            <Image src={AboutTwoShape4} width={104} height={72} alt='shape' />
                                         </div>
                                     </div>
-                                    <div className="about-one__circle-text">
-                                        <div className="about-one__round-text-box">
-                                            <div className="inner">
-                                                <div className="about-one__curved-circle rotate-me">
-                                                    {"WELCOME TO OUR COMPANY WORKING Poperly SINCE 2002".split("").map((char, index) => (
-                                                        <span key={index}
-                                                            style={{
-                                                                transform: `rotate(${index * 9.72}deg)`,
-                                                                position: 'absolute',
-                                                                transformOrigin: "center 7.33333em",
-                                                                left: '50%',
-                                                                marginLeft: "-0.4em"
-                                                            }}>
-                                                            {char}
-                                                        </span>
-                                                    ))}
-                                                </div>
-                                            </div>
-                                            <div className="overlay-icon-box">
-                                                <Link href="/about"><i className="icon-plane"></i></Link>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div className="about-one__shape-1">
-                                        <Image src={AboutOneShape1} width={98} height={110} alt='about' />
-                                    </div>
-                                    <div className="about-one__shape-2">
-                                        <Image src={AboutOneShape2} width={131} height={115} alt='about' />
-                                    </div>
-                                </div>
-                            </FadeInAdvanced>
+                                </FadeInAdvanced>
+                            </div>
                         </div>
-                    </div>
+                        
+                   
                     <div className="col-xl-6">
                         <div className="about-one__right">
                             <div className="section-title text-left sec-title-animation animation-style2">
                                 <div className="section-title__tagline-box">
-                                    <span className="section-title__tagline-border"></span>
-                                    <div className="section-title__shape-1">
-                                        <i className="fas fa-plane"></i>
-                                    </div>
+                                    
                                     <h6 className="section-title__tagline">ABOUT US</h6>
-                                    <span className="section-title__tagline-border"></span>
-                                    <div className="section-title__shape-2">
-                                        <i className="fas fa-plane"></i>
-                                    </div>
+                                    
+                                    
                                 </div>
                                 <h3 className="section-title__title">
                                     <TextAnimation animationStyle="style2">
@@ -141,7 +84,7 @@ const AboutOne: React.FC = () => {
                             <div className="about-one__point-box">
                                 <ul className="about-one__point">
                                     <li>
-                                        <div className="about-one__point-icon">
+                                        <div className="about-one__point-icon" style={{ backgroundColor: '#000' }}>
                                             <span className="icon-worldwide-shipping-1"></span>
                                         </div>
                                         <div className="about-one__point-content">
@@ -150,7 +93,7 @@ const AboutOne: React.FC = () => {
                                         </div>
                                     </li>
                                     <li>
-                                        <div className="about-one__point-icon">
+                                        <div className="about-one__point-icon" style={{ backgroundColor: '#000' }}>
                                             <span className="icon-24-hours-service"></span>
                                         </div>
                                         <div className="about-one__point-content">

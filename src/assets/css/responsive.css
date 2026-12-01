@@ -2903,9 +2903,6 @@
         display: none;
     }
 
-    .main-menu__wrapper-inner {
-        padding: 0 20px;
-    }
 
     .main-menu__call {
         display: none;
@@ -2983,9 +2980,7 @@
         display: none;
     }
 
-    .main-menu__wrapper-inner {
-        padding: 0 15px;
-    }
+   
 
 
 
@@ -3032,9 +3027,6 @@
         display: none;
     }
 
-    .main-menu__wrapper-inner {
-        padding: 0 15px;
-    }
 
     .main-menu__call {
         display: none;
@@ -3089,10 +3081,7 @@
         display: none;
     }
 
-    .main-menu__wrapper-inner {
-        padding: 0 15px;
-    }
-
+    
     .main-menu__right {
         display: none;
     }
@@ -3160,9 +3149,7 @@
         display: none;
     }
 
-    .main-menu__wrapper-inner {
-        padding: 0 25px;
-    }
+    
 
     .main-menu__call {
         display: none;
