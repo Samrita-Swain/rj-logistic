@@ -69,7 +69,7 @@ const MobileManuList: React.FC = () => {
                 </ul> */}
             </li>
             <li className={`${currentPath === "/about" ? "current" : ""}`} onClick={closeMobileManu}>
-                <Link href="#">About Us</Link>
+                <Link href="/about">About Us</Link>
             </li>
             {/* <li className="dropdown">
                 <a href="#" className={`${isPages || findLocation(pagesList) ? "expanded" : ""}`}>
@@ -168,8 +168,11 @@ const MobileManuList: React.FC = () => {
                     }
                 </ul>
             </li> */}
+            <li className={`${currentPath === "/social-work" ? "current" : ""}`} onClick={closeMobileManu}>
+                <Link href="/social-work">Social Work</Link>
+            </li>
             <li className={`${currentPath === "/contact" ? "current" : ""}`} onClick={closeMobileManu}>
-                <Link href="#">Contact</Link>
+                <Link href="/contact">Contact</Link>
             </li>
         </ul>
     );

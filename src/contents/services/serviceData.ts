@@ -106,57 +106,34 @@ export const servicesThreeData: ServiceThreeItem[] = [
     {
         id: 1,
         icon: "icon-worldwide-shipping",
-        title: "International Shipping",
-        description: "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.",
-        link: "/international-transport",
+        title: "Our Mission",
+        description: "To be recognized as one of the best companies to work for by providing a transparent work environment and equal growth opportunities. To be recognized as the most trusted Logistics Company by providing time bound & cost-effective single window logistics solutions by continuously enhancing and expanding our 3PL services.",
+        link: "#",
         animationVariant: "fadeInLeft",
         delay: 100,
     },
     {
         id: 2,
-        icon: "icon-shipment",
-        title: "Ocean Freight",
-        description: "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.",
-        link: "/ocean-transport",
+        icon: "icon-delivery-man",
+        title: "Our Vision",
+        description: "To improve the quality of lives of our employees, clients, vendors, shareholders and of the society at large by being recognized with impeccable reputation for trust, integrity, transparency & honesty.",
+        link: "#",
         animationVariant: "fadeInUp",
         delay: 200,
     },
     {
         id: 3,
-        icon: "icon-delivery-man",
-        title: "Rail Freight",
-        description: "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.",
-        link: "/emergency-transport",
+        icon: "icon-shipment",
+        title: "20+ Years of Industry Experience",
+        description: "RJ Group boasts over 20 years of collective experience, enabling us to understand and overcome unique logistics challenges with confidence and professionalism.",
+        link: "#",
         animationVariant: "fadeInRight",
         delay: 300,
     },
-    {
-        id: 4,
-        icon: "icon-truck",
-        title: "Road Freight",
-        description: "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.",
-        link: "/track-transport",
-        animationVariant: "fadeInLeft",
-        delay: 400,
-    },
-    {
-        id: 5,
-        icon: "icon-shipment",
-        title: "Local Truck Transport",
-        description: "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.",
-        link: "/track-transport",
-        animationVariant: "fadeInUp",
-        delay: 500,
-    },
-    {
-        id: 6,
-        icon: "icon-delivery-man",
-        title: "Fast Personal Delivery",
-        description: "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.",
-        link: "/personal-delivery",
-        animationVariant: "fadeInRight",
-        delay: 600,
-    },
+  
 ];
+
+
+
 
 

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import DefaultBanner from '@/features/default-banner/DefaultBanner';
-import AboutOne from '@/features/home-one/AboutOne';
+import AboutOneAbout from '@/features/home-one/AboutOneAbout';
 import BrandOne from '@/features/home-one/BrandOne';
 import DownloadAppOne from '@/features/home-one/DownloadAppOne';
 import ServicesOne from '@/features/home-one/ServicesOne';
@@ -11,24 +11,28 @@ import BlogTwo from '@/features/home-two/BlogTwo';
 import FindTransport from '@/features/home-two/FindTransport';
 import TeamTwo from '@/features/home-two/TeamTwo';
 import React from 'react';
+import AboutThree from '@/features/home-three/AboutThree';
+import ServicesThree from '@/features/home-three/ServicesThree';
+import ProcessOneAbout from '@/features/home-one/ProcessOneAbout';
+import LogisticsOverview from '@/features/home-one/LogisticsOverview';
 
 export const metadata: Metadata = {
-    title: "About Us | Tanspot - Logistics and Transportation NextJS Template",
+    title: "About Us | RJ Logistic Pvt. Ltd.",
 }
 
 const page: React.FC = () => {
     return (
         <>
             <DefaultBanner title='About' />
-            <AboutOne />
-            <SlidingTextOne />
-            <ServicesOne />
+            <AboutThree />
+            {/* <AboutOne /> */}
+            {/* <SlidingTextOne /> */}
+            {/* <ServicesOne /> */}
+            <ServicesThree />
             <FindTransport />
-            <TestimonialThree />
-            <DownloadAppOne />
-            <TeamTwo />
-            <BlogTwo />
-            <BrandOne />
+            <ProcessOneAbout />
+            <LogisticsOverview />
+            <AboutOneAbout />
         </>
     );
 };

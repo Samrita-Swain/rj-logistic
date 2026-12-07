@@ -6,7 +6,7 @@ import DefaultBanner from '@/features/default-banner/DefaultBanner';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: "Contact Us | Tanspot - Logistics and Transportation NextJS Template",
+    title: "Contact Us | RJ Logistic Pvt. Ltd.",
 }
 
 const page: React.FC = () => {

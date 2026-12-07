@@ -13,8 +13,8 @@ const MultiPageManuList: React.FC = () => {
     return (
         <ul className="main-menu__list">
             {/* <li className={`dropdown ${findLocation(homeList) ? "current" : ""}`}> */}
-             <li className={currentPath === "#" ? "current" : ""}>
-                <a href="#">Home </a>
+             <li className={currentPath === "/" ? "current" : ""}>
+                <a href="/">Home </a>
                 {/* <ul className="shadow-box">
                     {
                         homeList.map((item: MenuItem) => (
@@ -24,7 +24,7 @@ const MultiPageManuList: React.FC = () => {
                 </ul> */}
             </li>
             <li className={currentPath === "#" ? "current" : ""}>
-                <Link href="#">About</Link>
+                <Link href="/about">About</Link>
             </li>
             {/* <li className={`dropdown ${findLocation(pagesList) ? "current" : ""}`}>
                 <a href="#">Pages</a>
@@ -67,8 +67,11 @@ const MultiPageManuList: React.FC = () => {
                     }
                 </ul>
             </li> */}
+            <li className={currentPath === "/social-work" ? "current" : ""}>
+                <Link href="/social-work">Social Work</Link>
+            </li>
             <li className={currentPath === "/contact" ? "current" : ""}>
-                <Link href="#">Contact</Link>
+                <Link href="/contact">Contact</Link>
             </li>
         </ul>
     );

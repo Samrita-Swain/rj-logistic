@@ -1,8 +1,8 @@
 "use client";
 
 import AboutThreeShape2 from '@/assets/images/shapes/about-three-shape-2.png';
-import AboutThreeImg1 from '@/assets/images/resources/about-three-img-1.jpg';
-import AboutThreeImg2 from '@/assets/images/resources/about-three-img-2.jpg';
+import AboutThreeImg1 from '@/assets/images/resources/about-us-3.webp';
+import AboutThreeImg2 from '@/assets/images/resources/about-us-02.webp';
 import useTransportContext from '@/components/context/useTransportContext';
 import FadeInAdvanced from '@/components/elements/FadeInAdvanced';
 import CounterUp from '@/components/elements/CounterUp';
@@ -35,7 +35,7 @@ export default function AboutThree() {
                                     </div>
                                     <div className="about-three__experience-box">
                                         <div className="about-three__count-box">
-                                            <h3  ><CounterUp ending={25} /></h3>
+                                            <h3  ><CounterUp ending={20} /></h3>
                                             <span>+</span>
                                         </div>
                                         <p className="about-three__experience-text">Years of Experiences</p>
@@ -53,28 +53,25 @@ export default function AboutThree() {
                             >
                                 <div className="section-title text-left sec-title-animation animation-style2">
                                     <div className="section-title__tagline-box">
-                                        <span className="section-title__tagline-border"></span>
+                                        {/* <span className="section-title__tagline-border"></span>
                                         <div className="section-title__shape-1">
                                             <i className="fas fa-plane"></i>
-                                        </div>
+                                        </div> */}
                                         <h6 className="section-title__tagline">ABOUT US</h6>
-                                        <span className="section-title__tagline-border"></span>
+                                        {/* <span className="section-title__tagline-border"></span>
                                         <div className="section-title__shape-2">
                                             <i className="fas fa-plane"></i>
-                                        </div>
+                                        </div> */}
                                     </div>
                                     <h3 className="section-title__title">
                                         <TextAnimation animationStyle="style2">
-                                            Our Expertise Stands in <span>Logistics
-                                                Solutions</span>
+                                            From Mines to Markets, <span>We Move Progress.</span>
                                         </TextAnimation>
                                     </h3>
                                 </div>
-                                <p className="about-three__text">There are many variations of passages available randomised
-                                    words
-                                    which the majority have suffered alteration in some form, by injected humour look page
-                                    when looking at its layout even slightly believable.</p>
-                                <div className="about-three__points-box">
+                                <p className="about-three__text">RJ Logistic Pvt. Ltd., established in 2005, is a leading logistics and transportation service provider in India, specializing in bulk commodity transportation and end-to-end supply chain solutions for the mining and metals industry. With nearly two decades of experience, we provide reliable and cost-effective transportation services for essential commodities such as iron ore, coal, manganese, and bauxite across India. Backed by a robust fleet, strategic operational planning, and expertise in warehousing and supply chain optimization, we are committed to ensuring the safe, timely, and efficient movement of 
+                                    goods while delivering excellence and value to our clients.</p>
+                                {/* <div className="about-three__points-box">
                                     <ul className="about-three__points list-unstyled">
                                         <li>
                                             <div className="icon">
@@ -115,12 +112,12 @@ export default function AboutThree() {
                                         </div>
                                         <p>Skilled Technicians Invest in a quality phone case to protect device.</p>
                                     </li>
-                                </ul>
+                                </ul> */}
                                 <div className="about-three__btn-and-video">
                                     <div className="about-three__btn-box">
-                                        <Link href="/about" className="thm-btn">Discover More<span><i className="icon-right-arrow"></i></span></Link>
+                                        <Link href="#" className="thm-btn">Join With Us<span><i className="icon-right-arrow"></i></span></Link>
                                     </div>
-                                    <div className="about-three__video-box">
+                                    {/* <div className="about-three__video-box">
                                         <div className="about-three__video-link">
                                             <a href="#" className="video-popup" onClick={(e) => handleVideoClick(e, "https://www.youtube.com/watch?v=rbFoRH2deeY")}>
                                                 <div className="about-three__video-icon">
@@ -131,7 +128,7 @@ export default function AboutThree() {
                                         </div>
                                         <p className="about-three__video-text">
                                             Watch Our Support</p>
-                                    </div>
+                                    </div> */}
                                 </div>
                             </FadeInAdvanced>
                         </div>

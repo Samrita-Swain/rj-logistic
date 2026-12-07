@@ -15,12 +15,12 @@ const DefaultBanner: React.FC<ThisBanner> = ({ title, titleLink = "", subTitle =
             </div>
             <div className="container">
                 <div className="page-header__inner">
-                    <div className="page-header__img-1">
+                    {/* <div className="page-header__img-1">
                         <Image src={headerImg} width={440} height={430} alt='Image'/>
                     </div>
                     <div className="page-header__shape-1 float-bob-y">
                         <Image src={headerShape} width={267} height={269} alt='Image'/>
-                    </div>
+                    </div> */}
                     <h3>{title}</h3>
                     <div className="thm-breadcrumb__inner">
                         <ul className="thm-breadcrumb list-unstyled">

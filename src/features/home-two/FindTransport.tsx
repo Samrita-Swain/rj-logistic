@@ -18,11 +18,11 @@ export default function FindTransport() {
                             </div>
                             <div className="content">
                                 <span>Call Us Free</span>
-                                <p><a href="tel:+9993256589">+999 325 6589</a></p>
+                                <p><a href="tel:+917077730658">+91 7077730658</a></p>
                             </div>
                         </div>
                         <div className="find-transport__btn-box">
-                            <Link href="/contact" className="thm-btn">Get a Quote<span><i
+                            <Link href="#" className="thm-btn">Get a Quote<span><i
                                 className="icon-right-arrow"></i></span></Link>
                         </div>
                     </div>

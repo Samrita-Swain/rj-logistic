@@ -18,8 +18,8 @@ const ContactMain = () => {
                                         <span className="icon-phone-call"></span>
                                     </div>
                                     <p>Contact Us</p>
-                                    <h5><a href="tel:558270575405">+55 827 057 5405</a></h5>
-                                    <h5><a href="tel:558270575405">+55 827 057 5405</a></h5>
+                                    <h5><a href="tel:+917077730658">+91 7077730658</a></h5>
+                                    <h5><a href="tel:+917894461992">+91 7894461992</a></h5>
                                 </div>
                             </FadeInAdvanced>
                         </div>
@@ -35,8 +35,7 @@ const ContactMain = () => {
                                         <span className="icon-email"></span>
                                     </div>
                                     <p>Mail Us</p>
-                                    <h5><a href="mailto:example@gamil.com">example@gamil.com</a></h5>
-                                    <h5><a href="mailto:example@gamil.com">example@gamil.com</a></h5>
+                                    <h5><a href="mailto:rj@rjlogistic.com">rj@rjlogistic.com</a></h5>
                                 </div>
                             </FadeInAdvanced>
                         </div>
@@ -52,8 +51,8 @@ const ContactMain = () => {
                                         <span className="icon-24-hours-service"></span>
                                     </div>
                                     <p>Working Hours</p>
-                                    <h5>Wednesday - Sunday
-                                        <br /> 7:00 AM - 5:00 PM</h5>
+                                    <h5>Monday - Sunday
+                                        <br /> 10:00 AM - 7:00 PM</h5>
                                 </div>
                             </FadeInAdvanced>
                         </div>
@@ -69,7 +68,8 @@ const ContactMain = () => {
                                         <span className="icon-location1"></span>
                                     </div>
                                     <p>Our Office Location</p>
-                                    <h5>12 Green Road 05 New Yark</h5>
+                                    <h5>N4/320F, IRC Village, Nayapalli,
+Bhubaneswar, Odisha - 751015</h5>
                                 </div>
                             </FadeInAdvanced>
                         </div>
@@ -83,8 +83,16 @@ const ContactMain = () => {
                         <div className="row">
                             <div className="col-xl-6">
                                 <div className="contact-page__left">
-                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4562.753041141002!2d-118.80123790098536!3d34.152323469614075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80e82469c2162619%3A0xba03efb7998eef6d!2sCostco+Wholesale!5e0!3m2!1sbn!2sbd!4v1562518641290!5m2!1sbn!2sbd"
-                                        className="google-map__one"></iframe>
+                                     <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3742.289239623108!2d85.80968041017987!3d20.288291581103454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1909d3e7b1beaf%3A0xedefc12c160d221!2sN-4%2C%20near%20gastero%20clinic%2C%20IRC%20Village%2C%20Nayapalli%2C%20Bhubaneswar%2C%20Odisha%20751015!5e0!3m2!1sen!2sin!4v1796640325277!5m2!1sen!2sin"
+      width="100%"
+      height="450"
+      style={{ border: 0 }}
+      allowFullScreen
+      loading="lazy"
+      referrerPolicy="strict-origin-when-cross-origin"
+      title="Our Location - Google Maps"
+    />
                                 </div>
                             </div>
                             <div className="col-xl-6">

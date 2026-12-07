@@ -8,29 +8,25 @@ export interface FaqItem {
 export const faqDataOne: FaqItem[] = [
     {
         id: 1,
-        question: "What logistics services does RJ Logistic provide?",
-        answer: `RJ Logistic offers comprehensive logistics and transportation solutions, including Full Truck Load (FTL), Less Than Truck Load (LTL), Over Dimensional Cargo (ODC), multimodal transportation, and time-sensitive delivery services.`,
+        question: "What logistics services does RJ Logistic Pvt. Ltd. provide?",
+        answer: `We offer end-to-end logistics solutions including transportation, warehousing, supply chain optimization, and 3PL services across India.`,
     },
     {
         id: 2,
-        question: "Does RJ Logistic provide transportation services across India?",
-        answer: `Yes, RJ Logistic provides Pan-India logistics and transportation services, connecting major cities and various destinations across the country through its extensive transportation network.`,
+        question: "Can I track my shipment in real time?",
+        answer: `Yes, RJ Logistic provides real-time tracking and status updates for all shipments to ensure transparency and peace of mind.`,
     },
     {
         id: 3,
-        question: "What is the difference between FTL and LTL transportation?",
-        answer: `Full Truck Load (FTL) means an entire truck is dedicated to a single shipment, while Less Than Truck Load (LTL) allows multiple shipments from different customers to share the same vehicle. The right option depends on your cargo volume and delivery requirements.`,
+        question: "Which industries do you serve?",
+        answer: `We serve a wide range of industries such as automotive, FMCG, pharmaceuticals, textiles, chemicals, mining, and many more.`,
     },
     {
         id: 4,
-        question: "Does RJ Logistic handle Over Dimensional Cargo (ODC)?",
-        answer: `Yes, RJ Logistic offers ODC transportation solutions for oversized and heavy cargo that requires specialized handling, suitable vehicles, and careful transportation planning.`,
+        question: "How do I get a logistics quotation?",
+        answer: `You can use our Contact Us form or call our support to get a customized quotation based on your logistics needs.`,
     },
-    {
-        id: 5,
-        question: "Can I track my shipment during transportation?",
-        answer: `RJ Logistic offers GPS-enabled fleet solutions and real-time shipment visibility to help customers stay informed about their cargo movement and delivery progress.`,
-    },
+    
 ];
 export const faqDataTwo: FaqItem[] = [
     {
