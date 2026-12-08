@@ -63,7 +63,7 @@ const FooterOne: React.FC = () => {
                                     <div className="footer-widget__link-box">
                                         <ul className="footer-widget__link list-unstyled">
                                             <li><Link href="/about">About Us</Link></li>
-                                            <li><Link href="/services">Services</Link></li>
+                                            <li><Link href="#">Services</Link></li>
                                             <li><Link href="/social-work">Social Work</Link></li>
                                             <li><Link href="/contact">Contact</Link></li>
                                         </ul>
@@ -141,7 +141,7 @@ const FooterOne: React.FC = () => {
                 <div className="container">
                     <div className="site-footer__bottom-inner">
                         <p className="site-footer__bottom-text">
-                            © Copywright 2026 by <a href="#">RJ Logistics</a> All Rights Reserved By <a href="https://crushaderstech.com/">Crushaders Tech</a>.
+                            © Copywright 2026 by <a href="#">RJ Logistics</a> Design & Developed By <a href="https://crushaderstech.com/">Crushaders Tech</a>.
                         </p>
                         <ul className="list-unstyled site-footer__bottom-menu">
                             <li><Link href="#">Support</Link></li>

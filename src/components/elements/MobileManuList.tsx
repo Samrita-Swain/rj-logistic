@@ -96,7 +96,7 @@ const MobileManuList: React.FC = () => {
                 </ul>
             </li> */}
             <li className="dropdown">
-                <a href="#" className={`${isServices || findLocation(servicesList) ? "expanded" : ""}`}>
+                <a href="/services" className={`${isServices || findLocation(servicesList) ? "expanded" : ""}`}>
                     Services
                     {/* <button className={`${isServices ? "expanded" : ""}`} onClick={handleServices} > <i className="fa fa-angle-down"></i></button> */}
                 </a>
