@@ -2648,7 +2648,9 @@
 
 
 @media only screen and (min-width: 768px) and (max-width: 991px) {
-
+.about-two__img-two img{
+    display: none;
+}
     .banner-one__img,
     .banner-one__line-shpae1,
     .banner-one__line-shpae2 {
