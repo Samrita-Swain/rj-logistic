@@ -47,7 +47,7 @@ const HeaderOne: React.FC = () => {
                             </div>
                         </li>
                     </ul>
-                    <p className="main-menu__top-welcome-text">Welcome to Our Tanspot Office</p>
+                    <p className="main-menu__top-welcome-text">Welcome to RJ Logistics</p>
                     <div className="main-menu__top-right">
                         <div className="main-menu__top-time">
                             <div className="main-menu__top-time-icon">
