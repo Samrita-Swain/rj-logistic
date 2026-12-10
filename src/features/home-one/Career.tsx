@@ -204,10 +204,8 @@ const industries = [
                                     </div>
 
                                     <h3 className="section-title__title">
-                                        <TextAnimation animationStyle="style2">
-                                            Join Our Team at <br />
+                                         Join Our Team at <br />
                                             <span>RJ Logistic Pvt. Ltd.</span>
-                                        </TextAnimation>
                                     </h3>
 
                                 </div>
@@ -273,10 +271,8 @@ const industries = [
                     <div className="section-title text-center sec-title-animation animation-style1">
                     
                     <h3 className="section-title__title" style={{ marginBottom: "20px" }}>
-                        <TextAnimation animationStyle="style1">
-                            Our 
+                         Our 
                             <span> Culture</span>?
-                        </TextAnimation>
                     </h3>
                     <p>At RJ Logistic, we believe in teamwork, innovation, and continuous learning. We foster a work environment that encourages open communication, trust, and mutual respect.
 <br />
@@ -295,10 +291,8 @@ We value people who are passionate about logistics, tech-savvy, and driven to ma
                         
                     </div>
                      <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style2">
-                           Your Future with  
+                        Your Future with  
                             <span> RJ Logistic</span>
-                        </TextAnimation>
                     </h3>
                     <p>When you join RJ Logistic Pvt. Ltd., you invest in a brighter, stable, and skill-enhancing future.</p>
               

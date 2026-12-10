@@ -29,9 +29,7 @@ export default function FaqOne() {
                                    
                                 </div>
                                 <h3 className="section-title__title">
-                                    <TextAnimation animationStyle="style2">
-                                        Frequently Asking <br/><span>Any Question</span>
-                                    </TextAnimation>
+                                     Frequently Asking <br/><span>Any Question</span>
                                 </h3>
                             </div>
                             <div className="faq-one__img-box">

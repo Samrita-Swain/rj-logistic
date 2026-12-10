@@ -55,10 +55,8 @@ export default function SkillOne() {
                                     </div>
 
                                     <h3 className="section-title__title">
-                                        <TextAnimation animationStyle="style1">
-                                            Delivering Excellence in <br />
+                                         Delivering Excellence in <br />
                                             <span>Every Mile</span>
-                                        </TextAnimation>
                                     </h3>
                                 </div>
 

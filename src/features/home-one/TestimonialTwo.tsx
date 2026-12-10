@@ -87,10 +87,8 @@ export default function TestimonialTwo() {
                        
                     </div>
                     <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style1">
-                            Happy
+                         Happy
                             Client Feedback <br /> <span>About Our Service</span>
-                        </TextAnimation>
                     </h3>
                 </div>
                 <div className="testimonial-two__middle">

@@ -64,9 +64,7 @@ export default function AboutThree() {
                                         </div> */}
                                     </div>
                                     <h3 className="section-title__title">
-                                        <TextAnimation animationStyle="style2">
-                                            From Mines to Markets, <span>We Move Progress.</span>
-                                        </TextAnimation>
+                                         From Mines to Markets, <span>We Move Progress.</span>
                                     </h3>
                                 </div>
                                 <p className="about-three__text">RJ Logistic Pvt. Ltd., established in 2005, is a leading logistics and transportation service provider in India, specializing in bulk commodity transportation and end-to-end supply chain solutions for the mining and metals industry. With nearly two decades of experience, we provide reliable and cost-effective transportation services for essential commodities such as iron ore, coal, manganese, and bauxite across India. Backed by a robust fleet, strategic operational planning, and expertise in warehousing and supply chain optimization, we are committed to ensuring the safe, timely, and efficient movement of 

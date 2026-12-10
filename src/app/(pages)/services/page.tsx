@@ -117,11 +117,10 @@ const page: React.FC = () => {
                                            <h6 className="section-title__tagline">We do things better</h6>       
                                        </div>
                                        <h3 className="section-title__title">
-                                           <TextAnimation animationStyle="style1">
-                                             Our 
+                                            Our
                                                <span> Services</span>
-                                           </TextAnimation>
                                        </h3>
+                                       
                                    </div>
                     <div className="row">
                         {servicesDatacontent.map((service: ServiceItem) => (
@@ -175,10 +174,8 @@ const page: React.FC = () => {
                                             
                                         </div>
                                          <h3 className="section-title__title">
-                                            <TextAnimation animationStyle="style2">
-                                               Value Added 
+                                             Value Added 
                                                 <span> Services</span>
-                                            </TextAnimation>
                                         </h3>
                                  
                                 </div>

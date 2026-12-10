@@ -47,6 +47,9 @@ const MultiPageManuList: React.FC = () => {
                     }
                 </ul> */}
             </li>
+            <li className={currentPath === "/team" ? "current" : ""}>
+                <Link href="/team">Our Team</Link>
+            </li>
             {/* <li className={`dropdown ${findLocation(shopList) ? "current" : ""}`}>
                 <a href="#">Shop</a>
                 <ul className="shadow-box">

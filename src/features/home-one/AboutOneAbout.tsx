@@ -51,9 +51,7 @@ const AboutOne: React.FC = () => {
                                     
                                 </div>
                                 <h3 className="section-title__title">
-                                    <TextAnimation animationStyle="style2">
-                                        Why <span>RJ Logistic Pvt. Ltd.</span>?
-                                    </TextAnimation>
+                                    Why <span>RJ Logistic Pvt. Ltd.</span>?
                                 </h3>
                             </div>
                             

@@ -15,10 +15,8 @@ export default function ProcessOne() {
                         
                     </div>
                     <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style2">
-                            We Aim to Contribute Well
+                         We Aim to Contribute Well
                             <br /> to <span>Your Company</span>
-                        </TextAnimation>
                     </h3>
                 </div>
                 <div className="process-one__inner">

@@ -167,7 +167,7 @@
     }
 
     .contact-info__single {
-        padding: 40px 25px 41px;
+        padding: 30px 25px 30px;
     }
 
 
@@ -972,6 +972,16 @@
 
 /* Mobile Layout: 320px. */
 @media only screen and (max-width: 767px) {
+    .service-details__title-1 {
+    margin-top: 30px !important;
+    margin-bottom: 30px;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 40px;
+}
+    .about-one__point li{
+        max-width: 100%;
+    }
     .skill-one__progress-box{
         margin-right: 0 !important;
     }
@@ -980,7 +990,7 @@
     }
  
     .section-title__title {
-        font-size: 30px;
+        font-size: 26px;
     }
 
     .section-title__title br {
@@ -1314,7 +1324,11 @@
     }
 
     .site-footer__bottom-menu {
-        flex-direction: column;
+        flex-direction: row;
+        gap: 5px
+    }
+    .site-footer__bottom-menu li a{
+        font-size: 14px;
     }
 
     .site-footer__bottom-menu li+li {
@@ -1328,6 +1342,8 @@
 
     .about-two__left {
         margin-right: 0;
+        overflow: hidden;
+        border-radius: 20px;
     }
 
     .about-two__img {
@@ -1342,6 +1358,7 @@
         max-width: 320px;
         width: 100%;
         margin-top: 30px;
+        display: none;
     }
 
     .about-two__img-two img {
@@ -2101,7 +2118,7 @@
     }
 
     .contact-info {
-        padding: 80px 0 50px;
+        padding: 70px 0 50px;
     }
 
     .contact-page__left {
@@ -2135,7 +2152,7 @@
     }
 
     .page-header__inner {
-        padding: 80px 0 82px;
+        padding: 130px 0 80px;
     }
 
     .page-header__shape-1 {
@@ -2698,6 +2715,11 @@
 
 
 @media only screen and (max-width: 767px) {
+    .main-header {
+  position: fixed;
+  background: #fff;
+  padding: 5px 0px;
+}
 
     .banner-one__img,
     .banner-one__line-shpae1,
@@ -2735,7 +2757,7 @@
     }
 
     .banner-one {
-        padding: 92px 0 99px;
+        padding: 130px 0 80px;
     }
 
 

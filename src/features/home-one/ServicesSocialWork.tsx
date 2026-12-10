@@ -83,10 +83,8 @@ export default function ServicesTwo() {
                         <h6 className="section-title__tagline">CSR Activity</h6>       
                     </div>
                     <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style1">
-                          Further 
+                        Further 
                             <span> Efforts</span>
-                        </TextAnimation>
                     </h3>
                 </div>
                 <div className="services-two__carousel owl-theme owl-carousel">

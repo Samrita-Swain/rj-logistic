@@ -74,11 +74,11 @@ const AboutOne: React.FC = () => {
                                     
                                     
                                 </div>
+                                
                                 <h3 className="section-title__title">
-                                    <TextAnimation animationStyle="style2">
-                                        Moving India Forward with <span>Reliable Logistics.</span>
-                                    </TextAnimation>
-                                </h3>
+    Moving India Forward with
+        <span> Reliable Logistics.</span>
+</h3>
                             </div>
                             <p className="about-one__text">RJ Logistic is a trusted name in the logistics and transport industry, offering reliable and efficient services across India. With over 20+ years of experience, we are committed to ensuring your goods are delivered safely and on time.</p>
                             <div className="about-one__point-box">

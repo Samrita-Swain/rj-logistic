@@ -71,10 +71,8 @@ export default function ServicesTwo() {
                         <h6 className="section-title__tagline">What We Do</h6>       
                     </div>
                     <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style1">
-                           We are problem-solvers who believe in <br />
+                         We are problem-solvers who believe in <br />
                             <span>smart logistics.</span>
-                        </TextAnimation>
                     </h3>
                 </div>
                 <div className="services-two__carousel owl-theme owl-carousel">

@@ -65,9 +65,7 @@ const IndustriesServed: React.FC = () => {
                                            <h6 className="section-title__tagline">OUR INDUSTRY EXPERTISE</h6>       
                                        </div>
                                        <h3 className="section-title__title">
-                                           <TextAnimation animationStyle="style1">
                                             Industries <span>We Serve</span>
-                                           </TextAnimation>
                                        </h3>
                                        <p className="sectionDescription">
             We cater to a wide range of industries with tailored

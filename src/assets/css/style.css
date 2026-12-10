@@ -9434,9 +9434,14 @@ Error Page
   position: relative;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   flex-wrap: wrap;
-  padding: 26px 0 25px;
+      padding: 10px 0 10px;
+    display: flex;
+    
+}
+.site-footer__bottom-text{
+  font-size: 15px;
 }
 
 .site-footer__bottom-text {

@@ -23,10 +23,8 @@ export default function ServicesThree() {
                         </div> */}
                     </div>
                     <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style1">
-                            Why Choose 
+                         Why Choose 
                             <span> RJ Group</span>?
-                        </TextAnimation>
                     </h3>
                 </div>
                 <div className="row">

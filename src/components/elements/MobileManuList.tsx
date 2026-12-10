@@ -119,6 +119,9 @@ const MobileManuList: React.FC = () => {
                     }
                 </ul> */}
             </li>
+            <li className={`${currentPath === "/team" ? "current" : ""}`} onClick={closeMobileManu}>
+                <Link href="/team">Our Team</Link>
+            </li>
             {/* <li className="dropdown">
                 <a href="#" className={`${isShop || findLocation(shopList) ? "expanded" : ""}`}>
                     Shop

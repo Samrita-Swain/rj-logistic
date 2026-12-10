@@ -106,10 +106,8 @@ export default function TestimonialOne() {
                                                                             </div>
                                                                         </div>
                                                                         <h3 className="section-title__title">
-                                                                            <TextAnimation animationStyle="style1">
-                                                                                <span>Happy Client Feedback</span>
+                                                                            <span>Happy Client Feedback</span>
                                                                                 About Our Service
-                                                                            </TextAnimation>
                                                                         </h3>
                                                                     </div>
                                                                     <p className="testimonial-one__text">{testimonial?.message}</p>

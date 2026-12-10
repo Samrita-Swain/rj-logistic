@@ -138,10 +138,8 @@ export default function TeamOne() {
                         </div>
 
                         <h3 className="section-title__title">
-                            <TextAnimation animationStyle="style1">
-                                Introduce Our Expert <br />
+                            Introduce Our Expert <br />
                                 <span>Logistic Teams</span>
-                            </TextAnimation>
                         </h3>
 
                     </div>

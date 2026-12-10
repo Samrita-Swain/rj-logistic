@@ -170,10 +170,8 @@ export default function LogisticsOverview() {
                         
                     </div>
                     <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style2">
-                            Logistics Solutions Built on<br />
+                         Logistics Solutions Built on<br />
                             <span>Trust & Excellence.</span>
-                        </TextAnimation>
                     </h3>
 
           <p>
@@ -231,10 +229,8 @@ export default function LogisticsOverview() {
                         
                     </div>
                      <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style2">
-                           Our Specialized  
+                        Our Specialized  
                             <span> Services</span>
-                        </TextAnimation>
                     </h3>
              
             </div>
@@ -285,10 +281,8 @@ export default function LogisticsOverview() {
                         
                     </div>
                      <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style2">
-                           Industries We 
+                        Industries We 
                             <span> Serve</span>
-                        </TextAnimation>
                     </h3>
               
             </div>
@@ -327,9 +321,7 @@ export default function LogisticsOverview() {
   <div className="rj-block-heading">
     <div>
       <h3 className="section-title__title">
-        <TextAnimation animationStyle="style2">
-          <span>Fleet & Infrastructure</span>
-        </TextAnimation>
+       <span>Fleet & Infrastructure</span>
       </h3>
     </div>
 

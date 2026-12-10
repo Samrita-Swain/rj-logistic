@@ -28,10 +28,8 @@ export default function BlogOne() {
                         </div>
                     </div>
                     <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style2">
-                            Latest News Directly <br />
+                        Latest News Directly <br />
                             <span>From Our Blog</span>
-                        </TextAnimation>
                     </h3>
                 </div>
                 <div className="row">

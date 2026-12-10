@@ -63,9 +63,10 @@ const FooterOne: React.FC = () => {
                                     <div className="footer-widget__link-box">
                                         <ul className="footer-widget__link list-unstyled">
                                             <li><Link href="/about">About Us</Link></li>
-                                            <li><Link href="/services">Services</Link></li>
+                                            
+                                            <li><Link href="/team">Our Team</Link></li>
                                             <li><Link href="/career">Career</Link></li>
-                                            <li><Link href="/social-work">Social Work</Link></li>
+                                            
                                             <li><Link href="/contact">Contact</Link></li>
                                         </ul>
                                     </div>
@@ -82,11 +83,8 @@ const FooterOne: React.FC = () => {
                                         <h3 className="footer-widget__title">Our Services</h3>
                                     </div>
                                     <ul className="footer-widget__link list-unstyled">
-                                        <li><Link href="#">Bulk Load Transportation</Link>
-                                        </li>
-                                        <li><Link href="#">Full Truck Load (FTL) Services</Link>
-                                        </li>
-                                        <li><Link href="#">Dedicated Fleet & Route Services</Link></li>
+                                        <li><Link href="/services">Services</Link></li>
+                                        <li><Link href="/social-work">Social Work</Link></li>
                                        
                                     </ul>
                                 </div>
@@ -144,11 +142,11 @@ const FooterOne: React.FC = () => {
                         <p className="site-footer__bottom-text">
                             © Copywright 2026 by <a href="#">RJ Logistics</a> Design & Developed By <a href="https://crushaderstech.com/">Crushaders Tech</a>.
                         </p>
-                        <ul className="list-unstyled site-footer__bottom-menu">
+                        {/* <ul className="list-unstyled site-footer__bottom-menu">
                             <li><Link href="#">Support</Link></li>
                             <li><Link href="#">Terms and Condition</Link></li>
                             <li><Link href="#">Privacy and Policy</Link></li>
-                        </ul>
+                        </ul> */}
                     </div>
                 </div>
             </div>

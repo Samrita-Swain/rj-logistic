@@ -15,10 +15,8 @@ export default function ProcessOne() {
                         
                     </div>
                     <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style2">
-                            Reliable Service from <br />
+                        Reliable Service from <br />
                             <span>Start to Finish</span>
-                        </TextAnimation>
                     </h3>
                 </div>
                 <div className="process-one__inner">

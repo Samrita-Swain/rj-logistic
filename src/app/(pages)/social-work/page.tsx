@@ -32,10 +32,8 @@ const page: React.FC = () => {
                         </div> */}
                     </div>
                     <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style1">
-                           Empowering the <br/> 
+                        Empowering the <br/> 
                             <span>Underserved & Saving Lives</span>
-                        </TextAnimation>
                     </h3>
                     <p className="mb-5">Extending our commitment to society through community upliftment and accessible ambulance support.</p>
                     <div className="service-details__left">
