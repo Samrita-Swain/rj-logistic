@@ -972,6 +972,9 @@
 
 /* Mobile Layout: 320px. */
 @media only screen and (max-width: 767px) {
+    .services-two__content{
+        height: auto !important;
+    }
    .about-two-mobile-animation,
     .about-two-mobile-animation * {
         animation: none !important;
@@ -979,7 +982,7 @@
         transform: none !important;
         opacity: 1 !important;
     }
-    
+
     .service-details__title-1 {
     margin-top: 30px !important;
     margin-bottom: 30px;
