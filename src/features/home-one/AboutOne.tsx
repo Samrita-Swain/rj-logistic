@@ -27,7 +27,7 @@ const AboutOne: React.FC = () => {
             <div className="container">
                 <div className="row">
                     <div className="col-xl-6">
-                            <div className="about-two__left">
+                            <div className="about-two__left about-two-mobile-animation">
                                 <FadeInAdvanced
                                     variant={'slideInLeft'}
                                     delay={100}
