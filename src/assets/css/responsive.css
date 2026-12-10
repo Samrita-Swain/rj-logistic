@@ -2715,6 +2715,15 @@
 
 
 @media only screen and (max-width: 767px) {
+    .team-two__name {
+    margin-bottom: 5px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1em;
+}
+.team-two__content{
+    padding: 20px;
+}
     .main-header {
   position: fixed;
   background: #fff;
