@@ -39,7 +39,7 @@ const FooterOne: React.FC = () => {
                             <FadeInAdvanced variant={'fadeInUp'} delay={100} >
                                 <div className="footer-widget__column footer-widget__about">
                                     <div className="footer-widget__logo">
-                                        <Link href="/"><Image src={FooterLogo} width={170} height={40} alt='Logo' /></Link>
+                                        <Link href="/"><Image src={FooterLogo} width={200} height={70} alt='Logo' /></Link>
                                     </div>
                                     <p className="footer-widget__about-text">Safe, Convenient & Reliable Transportation of your goods anywhere in the country. </p>
                                     <div className="site-footer__social">
@@ -63,7 +63,8 @@ const FooterOne: React.FC = () => {
                                     <div className="footer-widget__link-box">
                                         <ul className="footer-widget__link list-unstyled">
                                             <li><Link href="/about">About Us</Link></li>
-                                            <li><Link href="#">Services</Link></li>
+                                            <li><Link href="/services">Services</Link></li>
+                                            <li><Link href="/career">Career</Link></li>
                                             <li><Link href="/social-work">Social Work</Link></li>
                                             <li><Link href="/contact">Contact</Link></li>
                                         </ul>

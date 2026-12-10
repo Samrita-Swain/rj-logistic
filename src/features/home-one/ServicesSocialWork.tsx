@@ -139,11 +139,11 @@ export default function ServicesTwo() {
                                                 <div className="text"><p>100% True Result Provide</p></div>
                                             </li>
                                         </ul> */}
-                                        <div className="services-two__btn">
+                                        {/* <div className="services-two__btn">
                                             <Link href={service.path}>
                                                 Read More <span className="icon-next"></span>
                                             </Link>
-                                        </div>
+                                        </div> */}
                                     </div>
                                 </div>
                             </SwiperSlide>

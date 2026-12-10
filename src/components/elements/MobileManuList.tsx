@@ -45,7 +45,7 @@ const MobileManuList: React.FC = () => {
     return (
         <ul className="main-menu__list mobileManulist">
             <li className="dropdown">
-                <a href="#" className={`${isHome || findLocation(homeList) ? "expanded" : ""}`}>
+                <a href="/" className={`${isHome || findLocation(homeList) ? "expanded" : ""}`}>
                     Home
                     {/* <button className={`${isHome ? "expanded" : ""}`} onClick={handleHome} > <i className="fa fa-angle-down"></i></button> */}
                 </a>
@@ -96,7 +96,7 @@ const MobileManuList: React.FC = () => {
                 </ul>
             </li> */}
             <li className="dropdown">
-                <a href="#" className={`${isServices || findLocation(servicesList) ? "expanded" : ""}`}>
+                <a href="/services" className={`${isServices || findLocation(servicesList) ? "expanded" : ""}`}>
                     Services
                     {/* <button className={`${isServices ? "expanded" : ""}`} onClick={handleServices} > <i className="fa fa-angle-down"></i></button> */}
                 </a>
@@ -168,6 +168,9 @@ const MobileManuList: React.FC = () => {
                     }
                 </ul>
             </li> */}
+            <li className={`${currentPath === "/career" ? "current" : ""}`} onClick={closeMobileManu}>
+                <Link href="/career">Career</Link>
+            </li>
             <li className={`${currentPath === "/social-work" ? "current" : ""}`} onClick={closeMobileManu}>
                 <Link href="/social-work">Social Work</Link>
             </li>

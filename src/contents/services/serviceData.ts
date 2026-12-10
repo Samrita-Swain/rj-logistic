@@ -15,6 +15,7 @@ export interface ServiceItem {
     image: string | StaticImageData;
     iconClass: string;
     text: string;
+    points?: string[];
 }
 export const servicesData: ServiceItem[] = [
     {
@@ -131,6 +132,57 @@ export const servicesThreeData: ServiceThreeItem[] = [
         delay: 300,
     },
   
+];
+
+
+
+
+export const servicesDatacontent: ServiceItem[] = [
+    {
+        id: 1,
+        title: "Multimodal Transportation",
+        link: "#",
+        image: ServicesOne14,
+        iconClass: "icon-truck",
+        count: "01",
+        text: "Flexible, efficient logistics using combined modes of transport to meet your cargo requirements across India.",
+        points: [
+            "Seamless Road, Rail & Air Connectivity",
+            "Cost-Effective Transportation Solutions",
+            "Reliable Pan-India Network",
+            "Real-Time Shipment Tracking"
+        ]
+    },
+    {
+        id: 2,
+        title: "Express Cargo",
+        link: "#",
+        image: ServicesOne12,
+        iconClass: "icon-shipment",
+        count: "02",
+        text: "Time-sensitive delivery service using fastest routes and real-time visibility to ensure reliability.",
+        points: [
+            "Priority & Time-Bound Deliveries",
+            "Fast and Secure Cargo Handling",
+            "Real-Time Shipment Updates",
+            "Reliable Door-to-Door Delivery"
+        ]
+    },
+    {
+        id: 3,
+        title: "Warehouse & 3PL Services",
+        link: "#",
+        image: ServicesOne13,
+        iconClass: "icon-delivery-man",
+        count: "03",
+        text: "Digitized, state-of-the-art warehousing solutions that support end-to-end 3PL operations.",
+        points: [
+            "Modern & Secure Warehousing",
+            "Inventory Management Solutions",
+            "Order Processing & Fulfillment",
+            "End-to-End 3PL Support"
+        ]
+    },
 ];
 
 

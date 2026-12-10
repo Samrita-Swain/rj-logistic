@@ -59,7 +59,7 @@ const MemberDetails: React.FC = () => {
                         </div>
                     </div>
                 </div>
-                <div className="team-details__bottom">
+                {/* <div className="team-details__bottom">
                     <div className="row">
                         <div className="col-xl-6 col-lg-6">
                             <div className="team-details__bottom-left">
@@ -127,7 +127,7 @@ const MemberDetails: React.FC = () => {
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> */}
             </div>
         </section>
     );

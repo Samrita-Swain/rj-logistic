@@ -276,7 +276,7 @@ export default function LogisticsOverview() {
         </div>
 
         {/* INDUSTRIES */}
-        <div className="rj-industries-section">
+        <div className="rj-industries-section rj-services-section ">
           <div className="rj-block-heading">
             <div>
                 <div className="section-title__tagline-box">

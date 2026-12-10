@@ -79,7 +79,7 @@ const StrickyHeader: React.FC = () => {
                                 </a>
                             </div>
                             <div className="main-menu__btn-box">
-                                <Link href="#" className="thm-btn">Join Us<span><i className="icon-right-arrow"></i></span></Link>
+                                <Link href="/contact" className="thm-btn">Join Us<span><i className="icon-right-arrow"></i></span></Link>
                             </div>
                         </div>
                     </div>
