@@ -190,10 +190,8 @@ export default function LogisticsOverview() {
                         
                     </div>
                      <h3 className="section-title__title">
-                        <TextAnimation animationStyle="style2">
-                            Our Core  
+                         Our Core  
                             <span> Values</span>
-                        </TextAnimation>
                     </h3>
             </div>
             <span className="rj-block-number">01 / VALUES</span>
