@@ -372,7 +372,7 @@ const TermsConditionsPage: React.FC = () => {
                 </div>
 
                 <div className="policyTitle">
-                  <span>SECTION 15</span>
+                  <span>15</span>
                   <h3>Contact Information</h3>
                 </div>
 

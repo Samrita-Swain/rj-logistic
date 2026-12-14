@@ -311,7 +311,7 @@ const PrivacyPolicyPage: React.FC = () => {
                 </div>
 
                 <div className="policyTitle">
-                  <span>SECTION 11</span>
+                  <span>11</span>
                   <h3>Contact Us</h3>
                 </div>
 
