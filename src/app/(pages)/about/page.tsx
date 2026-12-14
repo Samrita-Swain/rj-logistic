@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 const page: React.FC = () => {
     return (
-        <>
+       <>
             <DefaultBanner title='About' />
             <AboutThree />
             {/* <AboutOne /> */}

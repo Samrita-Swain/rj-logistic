@@ -15,8 +15,8 @@ export default function ProcessOne() {
                         
                     </div>
                     <h3 className="section-title__title">
-                         We Aim to Contribute Well
-                            <br /> to <span>Your Company</span>
+                         A Smarter Approach  
+                            <br />to <span>Seamless Logistics</span>
                     </h3>
                 </div>
                 <div className="process-one__inner">
@@ -26,9 +26,8 @@ export default function ProcessOne() {
                                 <span className="icon-phone-call"></span>
                                 <div className="process-one__count"></div>
                             </div>
-                            <h4 className="process-one__title">discovery call</h4>
-                            <p className="process-one__text">This process is dedicated to enhancing overall business
-                                efficiency and effectiveness.</p>
+                            <h4 className="process-one__title">Requirement & Planning</h4>
+                            <p className="process-one__text">We understand your transportation needs and develop tailored logistics plans for efficient cargo movement.</p>
                             <div className="process-one__shpae-1"></div>
                         </li>
                         <li>
@@ -36,9 +35,8 @@ export default function ProcessOne() {
                                 <span className="icon-box1"></span>
                                 <div className="process-one__count"></div>
                             </div>
-                            <h4 className="process-one__title">Replenishment & Picking</h4>
-                            <p className="process-one__text">This process is dedicated to enhancing overall business
-                                efficiency and effectiveness.</p>
+                            <h4 className="process-one__title">Load Management & Coordination</h4>
+                            <p className="process-one__text">Our team coordinates bulk material handling, resource allocation, and shipment preparation with precision.</p>
                             <div className="process-one__shpae-1"></div>
                         </li>
                         <li>
@@ -46,9 +44,8 @@ export default function ProcessOne() {
                                 <span className="icon-packaging"></span>
                                 <div className="process-one__count"></div>
                             </div>
-                            <h4 className="process-one__title">Packaging & Distribution</h4>
-                            <p className="process-one__text">This process is dedicated to enhancing overall business
-                                efficiency and effectiveness.</p>
+                            <h4 className="process-one__title">Handling & Dispatch</h4>
+                            <p className="process-one__text">We ensure organized cargo handling, operational coordination, and timely dispatch for smooth transportation.</p>
                             <div className="process-one__shpae-1"></div>
                         </li>
                         <li>
@@ -56,9 +53,8 @@ export default function ProcessOne() {
                                 <span className="icon-truck"></span>
                                 <div className="process-one__count"></div>
                             </div>
-                            <h4 className="process-one__title">Transportation Process</h4>
-                            <p className="process-one__text">This process is dedicated to enhancing overall business
-                                efficiency and effectiveness.</p>
+                            <h4 className="process-one__title">Transportation & Delivery</h4>
+                            <p className="process-one__text">We focus on safe, reliable, and timely delivery through efficient transportation and real-time shipment tracking.</p>
                         </li>
                     </ul>
                 </div>

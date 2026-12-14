@@ -23,7 +23,7 @@ export default function ProcessOne() {
                     <ul className="process-one__list list-unstyled">
                         <li className="process-one-about">
                             <div className="process-one__icon">
-                                <span className="icon-phone-call"></span>
+                                 <span className="icon-truck"></span>
                                 <div className="process-one__count"></div>
                             </div>
                             <h4 className="process-one__title">On-Time Delivery</h4>
