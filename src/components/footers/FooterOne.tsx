@@ -43,10 +43,8 @@ const FooterOne: React.FC = () => {
                                     </div>
                                     <p className="footer-widget__about-text">Safe, Convenient & Reliable Transportation of your goods anywhere in the country. </p>
                                     <div className="site-footer__social">
-                                        <Link href="#"><i className="icon-facebook-app-symbol"></i></Link>
-                                        <Link href="#"><i className="icon-twitter1"></i></Link>
-                                        <Link href="#"><i className="icon-instagram"></i></Link>
-                                        <Link href="#"><i className="fab fa-pinterest-p"></i></Link>
+                                        <Link href="https://www.instagram.com/rjlogistic.pvt?dmpr=MXFvdmNrZmNkamZkMg==" target="_blank" rel="noopener noreferrer"><i className="icon-instagram"></i></Link>
+                                        <Link href="https://www.linkedin.com/company/rj-logistic-pvt-ltd/" target="_blank" rel="noopener noreferrer"><i className="fab fa-linkedin-in"></i></Link>
                                     </div>
                                 </div>
                             </FadeInAdvanced>
@@ -68,6 +66,8 @@ const FooterOne: React.FC = () => {
                                             <li><Link href="/career">Career</Link></li>
                                             
                                             <li><Link href="/contact">Contact</Link></li>
+                                            <li><Link href="#">Privacy Policy</Link></li>
+                                            <li><Link href="#">Terms & Condition</Link></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -163,6 +163,8 @@ const FooterOne: React.FC = () => {
                                             <li><Link href="/career">Career</Link></li>
                                             
                                             <li><Link href="/contact">Contact</Link></li>
+                                            <li><Link href="#">Privacy Policy</Link></li>
+                                            <li><Link href="#">Terms & Condition</Link></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -236,10 +238,8 @@ const FooterOne: React.FC = () => {
                                         <h3 className="footer-widget__title">Let's Stay In Toch</h3>
                                     </div>
                                     <div className="site-footer__social mb-5 border-0">
-                                        <Link href="#"><i className="icon-facebook-app-symbol"></i></Link>
-                                        <Link href="#"><i className="icon-twitter1"></i></Link>
-                                        <Link href="#"><i className="icon-instagram"></i></Link>
-                                        <Link href="#"><i className="fab fa-pinterest-p"></i></Link>
+                                         <Link href="https://www.instagram.com/rjlogistic.pvt?dmpr=MXFvdmNrZmNkamZkMg==" target="_blank" rel="noopener noreferrer"><i className="icon-instagram"></i></Link>
+                                        <Link href="https://www.linkedin.com/company/rj-logistic-pvt-ltd/" target="_blank" rel="noopener noreferrer"><i className="fab fa-linkedin-in"></i></Link>
                                     </div>
                                     
                                 </div>

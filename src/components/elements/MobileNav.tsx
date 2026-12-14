@@ -46,10 +46,8 @@ const MobileNav: React.FC = () => {
                 </ul>
                 <div className="mobile-nav__top">
                     <div className="mobile-nav__social">
-                        <a href="#" className="fab fa-twitter"></a>
-                        <a href="#" className="fab fa-facebook-square"></a>
-                        <a href="#" className="fab fa-pinterest-p"></a>
-                        <a href="#" className="fab fa-instagram"></a>
+                        <a href="https://www.linkedin.com/company/rj-logistic-pvt-ltd/" target="_blank" rel="noopener noreferrer"><i className="fab fa-linkedin-in"></i></a>
+                            <a href="https://www.instagram.com/rjlogistic.pvt?dmpr=MXFvdmNrZmNkamZkMg==" target="_blank" rel="noopener noreferrer"><i className="fab fa-instagram"></i></a>
                     </div>
                 </div>
             </div>

@@ -56,10 +56,8 @@ const HeaderOne: React.FC = () => {
                             <p className="main-menu__top-text">Mon - Fri: 10:00 - 19:00</p>
                         </div>
                         <div className="main-menu__social">
-                            <a href="#"><i className="fab fa-twitter"></i></a>
-                            <a href="#"><i className="fab fa-facebook"></i></a>
-                            <a href="#"><i className="fab fa-pinterest-p"></i></a>
-                            <a href="#"><i className="fab fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/company/rj-logistic-pvt-ltd/" target="_blank" rel="noopener noreferrer"><i className="fab fa-linkedin-in"></i></a>
+                            <a href="https://www.instagram.com/rjlogistic.pvt?dmpr=MXFvdmNrZmNkamZkMg==" target="_blank" rel="noopener noreferrer"><i className="fab fa-instagram"></i></a>
                         </div>
                     </div>
                 </div>
