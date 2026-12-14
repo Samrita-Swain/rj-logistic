@@ -1023,7 +1023,7 @@
     }
  
     .section-title__title {
-        font-size: 26px;
+        font-size: 26px !important;
     }
 
     .section-title__title br {

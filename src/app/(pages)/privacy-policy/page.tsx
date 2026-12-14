@@ -228,7 +228,7 @@ const PrivacyPolicyPage: React.FC = () => {
                 PRIVACY & DATA PROTECTION
               </span>
 
-              <h2 className="section-title__title">
+              <h2 className="section-title__title mb-2">
                 Your Information. <br /><span>Our Responsibility.</span>
               </h2>
 

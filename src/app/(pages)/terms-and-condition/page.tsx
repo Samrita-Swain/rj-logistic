@@ -278,7 +278,7 @@ const TermsConditionsPage: React.FC = () => {
                 TERMS & LEGAL INFORMATION
               </span>
 
-              <h2 className="section-title__title">
+              <h2 className="section-title__title mb-3">
                 Clear Terms. <br /><span> Trusted Partnerships.</span>
               </h2>
 
