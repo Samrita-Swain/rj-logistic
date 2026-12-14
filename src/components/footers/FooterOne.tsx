@@ -66,8 +66,8 @@ const FooterOne: React.FC = () => {
                                             <li><Link href="/career">Career</Link></li>
                                             
                                             <li><Link href="/contact">Contact</Link></li>
-                                            <li><Link href="#">Privacy Policy</Link></li>
-                                            <li><Link href="#">Terms & Condition</Link></li>
+                                            <li><Link href="/privacy-policy">Privacy Policy</Link></li>
+                                            <li><Link href="/terms-and-condition">Terms & Condition</Link></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -163,8 +163,8 @@ const FooterOne: React.FC = () => {
                                             <li><Link href="/career">Career</Link></li>
                                             
                                             <li><Link href="/contact">Contact</Link></li>
-                                            <li><Link href="#">Privacy Policy</Link></li>
-                                            <li><Link href="#">Terms & Condition</Link></li>
+                                            <li><Link href="/privacy-policy">Privacy Policy</Link></li>
+                                            <li><Link href="/terms-and-condition">Terms & Condition</Link></li>
                                         </ul>
                                     </div>
                                 </div>
