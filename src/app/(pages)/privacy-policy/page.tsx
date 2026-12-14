@@ -382,13 +382,7 @@ const PrivacyPolicyPage: React.FC = () => {
 
               </div>
 
-              {/* GRIEVANCE CONTACT */}
-              <div className="grievanceBox">
-                <strong>Grievance Contact</strong>
-                <p>
-                  Designated Contact Details
-                </p>
-              </div>
+            
 
               {/* OFFICE HOURS */}
               <div className="officeHours">
