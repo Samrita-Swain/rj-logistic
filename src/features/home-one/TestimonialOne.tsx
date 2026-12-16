@@ -1,9 +1,9 @@
 "use client";
 
-import Testimonial11 from '@/assets/images/testimonial/user-01.webp';
-import Testimonial12 from '@/assets/images/testimonial/user-02.webp';
-import TestimonialOneThamb11 from '@/assets/images/testimonial/user-01.webp';
-import TestimonialOneThamb12 from '@/assets/images/testimonial/user-02.webp';
+import Testimonial11 from '@/assets/images/testimonial/male-user.webp';
+import Testimonial12 from '@/assets/images/testimonial/male-user.webp';
+import TestimonialOneThamb11 from '@/assets/images/testimonial/male-user.webp';
+import TestimonialOneThamb12 from '@/assets/images/testimonial/male-user.webp';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, Navigation } from 'swiper/modules';
 import type { Swiper as SwiperType } from 'swiper';

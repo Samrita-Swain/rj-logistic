@@ -5,10 +5,7 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation, Autoplay } from 'swiper/modules';
 import TestimonialTwoShape1 from '@/assets/images/shapes/testimonial-two-shape-1.png';
 import Testimonial21 from '@/assets/images/testimonial/male-user.webp';
-import Testimonial22 from '@/assets/images/testimonial/male-user.webp';
-import Testimonial23 from '@/assets/images/testimonial/male-user.webp';
-import Testimonial24 from '@/assets/images/testimonial/male-user.webp';
-import Testimonial25 from '@/assets/images/testimonial/male-user.webp';
+
 import { useState } from 'react';
 import Image, { StaticImageData } from 'next/image';
 import TextAnimation from '@/components/elements/TextAnimation';
@@ -36,7 +33,7 @@ const testimonialData: TestimonialItem[] = [
         name: "Suraj Ranjan Ray",
         designation: "Logistics Head",
         text: "We have had a positive experience working with RJ Logistics. Their transportation management and operational support have helped streamline our logistics activities. Their team is responsive, professional and dependable.",
-        clientImage: Testimonial22,
+        clientImage: Testimonial21,
         rating: 5
     },
     {
@@ -44,7 +41,7 @@ const testimonialData: TestimonialItem[] = [
         name: "Sidharth Nayak",
         designation: "Supply Chain Manager",
         text: "RJ Logistics demonstrates excellent coordination and dedication towards efficient cargo movement. Their focus on safety, communication and operational efficiency makes them a valuable logistics partner.",
-        clientImage: Testimonial23,
+        clientImage: Testimonial21,
         rating: 5
     },
     {
@@ -52,7 +49,7 @@ const testimonialData: TestimonialItem[] = [
         name: "Dipti Ranjan Biswal",
         designation: "Procurement Manager",
         text: "The team at RJ Logistics understands the importance of reliable transportation in business operations. Their professional approach and commitment to customer satisfaction make working with them a smooth experience.",
-        clientImage: Testimonial24,
+        clientImage: Testimonial21,
         rating: 5
     },
     {
@@ -60,7 +57,7 @@ const testimonialData: TestimonialItem[] = [
         name: "Sandeep Patel",
         designation: "Project Manager",
         text: "RJ Logistics has shown strong capabilities in managing transportation and logistics requirements. Their coordination, service support and focus on timely execution make them a dependable business partner.",
-        clientImage: Testimonial25,
+        clientImage: Testimonial21,
         rating: 5
     },
     
