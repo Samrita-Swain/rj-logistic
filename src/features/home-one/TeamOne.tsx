@@ -37,7 +37,6 @@ const teamMembersData: TeamMember[] = [
         socials: [
             { id: 1, icon: "fab fa-facebook-f", url: "#" },
             { id: 2, icon: "fab fa-twitter", url: "#" },
-            { id: 3, icon: "fab fa-pinterest-p", url: "#" },
             { id: 4, icon: "fab fa-instagram", url: "#" },
         ],
     },
@@ -49,7 +48,6 @@ const teamMembersData: TeamMember[] = [
         socials: [
             { id: 1, icon: "fab fa-facebook-f", url: "#" },
             { id: 2, icon: "fab fa-twitter", url: "#" },
-            { id: 3, icon: "fab fa-pinterest-p", url: "#" },
             { id: 4, icon: "fab fa-instagram", url: "#" },
         ],
     },
@@ -61,7 +59,6 @@ const teamMembersData: TeamMember[] = [
         socials: [
             { id: 1, icon: "fab fa-facebook-f", url: "#" },
             { id: 2, icon: "fab fa-twitter", url: "#" },
-            { id: 3, icon: "fab fa-pinterest-p", url: "#" },
             { id: 4, icon: "fab fa-instagram", url: "#" },
         ],
     },
@@ -73,7 +70,6 @@ const teamMembersData: TeamMember[] = [
         socials: [
             { id: 1, icon: "fab fa-facebook-f", url: "#" },
             { id: 2, icon: "fab fa-twitter", url: "#" },
-            { id: 3, icon: "fab fa-pinterest-p", url: "#" },
             { id: 4, icon: "fab fa-instagram", url: "#" },
         ],
     },
@@ -85,7 +81,6 @@ const teamMembersData: TeamMember[] = [
         socials: [
             { id: 1, icon: "fab fa-facebook-f", url: "#" },
             { id: 2, icon: "fab fa-twitter", url: "#" },
-            { id: 3, icon: "fab fa-pinterest-p", url: "#" },
             { id: 4, icon: "fab fa-instagram", url: "#" },
         ],
     },
