@@ -7,8 +7,10 @@ import Team11 from "@/assets/images/team/Mr.Arun-Jaiswal.webp";
 import Team12 from "@/assets/images/team/Mrs.Jyoti-Jaiswal.webp";
 import Team13 from "@/assets/images/team/Sangram-Sahoo.webp";
 import Team14 from "@/assets/images/team/SajadYousuf.webp";
-import Team15 from "@/assets/images/team/BabanParida.webp";
+import Team15 from "@/assets/images/team/Baban-Parida.webp";
 import Team21 from '@/assets/images/team/team-2-1.jpg';
+import Team22 from "@/assets/images/team/Amit-Baranwal.webp";
+import Team23 from "@/assets/images/team/Md.Ansarul-Haque.webp";
 
 import Image, { StaticImageData } from 'next/image';
 import Link from 'next/link';
@@ -22,7 +24,6 @@ type TeamMember = {
     socials: {
         facebook: string;
         twitter: string;
-        pinterest: string;
         instagram: string;
     };
 };
@@ -30,59 +31,75 @@ type TeamMember = {
 const teamData: TeamMember[] = [
     {
         id: 1,
+        name: "Mr. Amit Baranwal",
+        role: "CFO",
+        image: Team22,
+        description: "A visionary leader with over two decades of experience in the logistics industry. Mr. Jaiswal is known for building efficient systems, fostering strong client relationships, and steering strategic growth with a deep commitment to operational excellence.",
+        socials: { facebook: "#", twitter: "#", instagram: "#" }
+    },
+    {
+        id: 2,
         name: "Mr. Arun Jaiswal",
         role: "Director",
         image: Team11,
         description: "A visionary leader with over two decades of experience in the logistics industry. Mr. Jaiswal is known for building efficient systems, fostering strong client relationships, and steering strategic growth with a deep commitment to operational excellence.",
-        socials: { facebook: "#", twitter: "#", pinterest: "#", instagram: "#" }
+        socials: { facebook: "#", twitter: "#", instagram: "#" }
     },
     {
-        id: 2,
+        id: 3,
         name: "Mrs. Jyoti Jaiswal",
         role: "Director",
         image: Team12,
         description: "An innovation-driven strategist passionate about process improvement and digital transformation. Mrs. Jaiswal brings a unique blend of business acumen and people-centric leadership, ensuring sustainable growth and operational agility.",
-        socials: { facebook: "#", twitter: "#", pinterest: "#", instagram: "#" }
-    },
-    {
-        id: 3,
-        name: "Sangram Sahoo",
-        role: "Chief Executive Officer (CEO)",
-        image: Team13,
-        description: "Steering RJ Logistic Pvt. Ltd. toward growth with strategic leadership and a vision for excellence.",
-        socials: { facebook: "#", twitter: "#", pinterest: "#", instagram: "#" }
+        socials: { facebook: "#", twitter: "#", instagram: "#" }
     },
     {
         id: 4,
+        name: "Mr. Sangram Sahoo",
+        role: "Chief Executive Officer (CEO)",
+        image: Team13,
+        description: "Steering RJ Logistic Pvt. Ltd. toward growth with strategic leadership and a vision for excellence.",
+        socials: { facebook: "#", twitter: "#", instagram: "#" }
+    },
+    {
+        id: 5,
+        name: "Md. Ansarul Haque",
+        role: "Hr Head",
+        image: Team23,
+        description: "Steering RJ Logistic Pvt. Ltd. toward growth with strategic leadership and a vision for excellence.",
+        socials: { facebook: "#", twitter: "#", instagram: "#" }
+    },
+    {
+        id: 6,
         name: "Sajad Yousuf",
         role: "Senior Manager - Operation Head",
         image: Team14,
         description: "Focused on execution and process optimization, playing a vital role in our logistics ecosystem.",
-        socials: { facebook: "#", twitter: "#", pinterest: "#", instagram: "#" }
+        socials: { facebook: "#", twitter: "#", instagram: "#" }
     },
     {
-        id: 5,
-        name: "Baban Parida",
+        id: 7,
+        name: "Mr. Baban Parida",
         role: "Senior Manager - Finance & Accounts",
         image: Team15,
         description: "Managing financial operations with precision, ensuring compliance and fiscal responsibility.",
-        socials: { facebook: "#", twitter: "#", pinterest: "#", instagram: "#" }
+        socials: { facebook: "#", twitter: "#", instagram: "#" }
     },
     {
-        id: 6,
+        id: 8,
         name: "Manish Jaiswal",
         role: "Logistic Manager",
         image: Team21,
         description: "Ensuring smooth logistical operations and efficient coordination across departments.",
-        socials: { facebook: "#", twitter: "#", pinterest: "#", instagram: "#" }
+        socials: { facebook: "#", twitter: "#", instagram: "#" }
     },
     {
-        id: 7,
+        id: 9,
         name: "Pranaya Kumar Ghana",
         role: "Logistic Manager",
         image: Team21,
         description: "A key contributor to our delivery efficiency and operational excellence.",
-        socials: { facebook: "#", twitter: "#", pinterest: "#", instagram: "#" }
+        socials: { facebook: "#", twitter: "#", instagram: "#" }
     },
 ];
 
@@ -131,15 +148,19 @@ const TeamMain: React.FC = () => {
                                                 <Image
                                                     src={member.image}
                                                     width={300}
-                                                    height={250}
-                                                    alt={member.name}
+                                                    height={300}
+                                                    alt={member.name}  style={{
+    objectFit: "cover",
+    width: "100%",
+    height: "300px",
+  }}
                                                 />
                                             </div>
 
                                             <div className="team-two__social">
                                                 <Link href="#" onClick={(e) => e.preventDefault()}><i className="fab fa-facebook-f"></i></Link>
                                                 <Link href="#" onClick={(e) => e.preventDefault()}><i className="fab fa-twitter"></i></Link>
-                                                <Link href="#" onClick={(e) => e.preventDefault()}><i className="fab fa-pinterest-p"></i></Link>
+                                
                                                 <Link href="#" onClick={(e) => e.preventDefault()}><i className="fab fa-instagram"></i></Link>
                                             </div>
                                         </div>
@@ -222,11 +243,7 @@ const TeamMain: React.FC = () => {
                                             <i className="fab fa-twitter"></i>
                                         </a>
                                     )}
-                                    {selectedMember.socials.pinterest !== "#" && (
-                                        <a href={selectedMember.socials.pinterest} target="_blank" rel="noreferrer">
-                                            <i className="fab fa-pinterest-p"></i>
-                                        </a>
-                                    )}
+                                    
                                     {selectedMember.socials.instagram !== "#" && (
                                         <a href={selectedMember.socials.instagram} target="_blank" rel="noreferrer">
                                             <i className="fab fa-instagram"></i>

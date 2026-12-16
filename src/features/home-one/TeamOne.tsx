@@ -5,7 +5,9 @@ import Team11 from "@/assets/images/team/Mr.Arun-Jaiswal.webp";
 import Team12 from "@/assets/images/team/Mrs.Jyoti-Jaiswal.webp";
 import Team13 from "@/assets/images/team/Sangram-Sahoo.webp";
 import Team14 from "@/assets/images/team/SajadYousuf.webp";
-import Team15 from "@/assets/images/team/BabanParida.webp";
+import Team15 from "@/assets/images/team/Baban-Parida.webp";
+import Team16 from "@/assets/images/team/Amit-Baranwal.webp";
+import Team17 from "@/assets/images/team/Md.Ansarul-Haque.webp";
 
 import TextAnimation from "@/components/elements/TextAnimation";
 import Image, { StaticImageData } from "next/image";
@@ -31,6 +33,17 @@ type TeamMember = {
 const teamMembersData: TeamMember[] = [
     {
         id: 1,
+        name: "Mr. Amit Baranwal",
+        role: "CFO",
+        image: Team16,
+        socials: [
+            { id: 1, icon: "fab fa-facebook-f", url: "#" },
+            { id: 2, icon: "fab fa-twitter", url: "#" },
+            { id: 4, icon: "fab fa-instagram", url: "#" },
+        ],
+    },
+    {
+        id: 2,
         name: "Mr. Arun Jaiswal",
         role: "Director",
         image: Team11,
@@ -41,7 +54,7 @@ const teamMembersData: TeamMember[] = [
         ],
     },
     {
-        id: 2,
+        id: 3,
         name: "Mrs. Jyoti Jaiswal",
         role: "Director",
         image: Team12,
@@ -52,8 +65,8 @@ const teamMembersData: TeamMember[] = [
         ],
     },
     {
-        id: 3,
-        name: "Sangram Sahoo",
+        id: 4,
+        name: "Mr. Sangram Sahoo",
         role: "Chief Executive Officer (CEO)",
         image: Team13,
         socials: [
@@ -63,7 +76,18 @@ const teamMembersData: TeamMember[] = [
         ],
     },
     {
-        id: 4,
+        id: 5,
+        name: "Md. Ansarul Haque",
+        role: "Hr Head",
+        image: Team17,
+        socials: [
+            { id: 1, icon: "fab fa-facebook-f", url: "#" },
+            { id: 2, icon: "fab fa-twitter", url: "#" },
+            { id: 4, icon: "fab fa-instagram", url: "#" },
+        ],
+    },
+    {
+        id: 6,
         name: "Sajad Yousuf",
         role: "Senior Manager - Operation Head",
         image: Team14,
@@ -74,7 +98,7 @@ const teamMembersData: TeamMember[] = [
         ],
     },
     {
-        id: 5,
+        id: 7,
         name: "Baban Parida",
         role: "Senior Manager - Finance & Accounts",
         image: Team15,

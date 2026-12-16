@@ -3124,6 +3124,9 @@
     .testimonial-two__carousel.owl-theme .owl-nav{
         display: none;
     }
+    .testimonial-two__single-inner{
+        height: 400px;
+    }
 }
 /* Below 991px: Show */
 @media (max-width: 990px) {
