@@ -34,7 +34,17 @@ export default function FaqOne() {
                             </div>
                             <div className="faq-one__img-box">
                                 <div className="faq-one__img">
-                                    <Image src={FaqOneImg1} width={378} height={270} alt='Image' />
+                                    <Image
+  src={FaqOneImg1}
+  width={378}
+  height={270}
+  alt="FAQ illustration"
+  style={{
+    objectFit: "cover",
+    width: "100%",
+    height: "270px",
+  }}
+/>
                                 </div>
                                 
                             </div>
