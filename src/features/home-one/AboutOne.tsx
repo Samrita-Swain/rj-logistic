@@ -143,7 +143,7 @@ const AboutOne: React.FC = () => {
                             </div>
                             <div className="about-one__btn-and-author-box">
                                 <div className="about-one__btn-box">
-                                    <Link href="#" className="thm-btn">Read More
+                                    <Link href="/about" className="thm-btn">Read More
                                         <span><i className="icon-right-arrow"></i></span>
                                     </Link>
                                 </div>

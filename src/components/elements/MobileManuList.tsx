@@ -95,30 +95,10 @@ const MobileManuList: React.FC = () => {
                     }
                 </ul>
             </li> */}
-            <li className="dropdown">
-                <a href="/services" className={`${isServices || findLocation(servicesList) ? "expanded" : ""}`}>
-                    Services
-                    {/* <button className={`${isServices ? "expanded" : ""}`} onClick={handleServices} > <i className="fa fa-angle-down"></i></button> */}
-                </a>
-                {/* <ul className="shadow-box" style={{ display: `${isServices ? "block" : "none"}` }}>
-                    {
-                        servicesList.map((Item: MenuItem) => (
-                            <motion.li
-                                onClick={closeMobileManu}
-                                initial={{ x: -70, opacity: 0 }}
-                                whileInView={{ x: 0, opacity: 1 }}
-                                transition={{
-                                    duration: 0.1 * Item?.id,
-                                    ease: "easeOut"
-                                }}
-                                viewport={{ amount: 0.01, once: true }}
-                                key={Item?.id} className={`${currentPath === Item?.url ? "current" : ""}`} >
-                                <Link href={Item?.url}>{Item?.text}</Link>
-                            </motion.li>
-                        ))
-                    }
-                </ul> */}
+            <li className={`${currentPath === "/services" ? "current" : ""}`} onClick={closeMobileManu}>
+            <Link href="/services">Services</Link>
             </li>
+           
             <li className={`${currentPath === "/team" ? "current" : ""}`} onClick={closeMobileManu}>
                 <Link href="/team">Our Team</Link>
             </li>
