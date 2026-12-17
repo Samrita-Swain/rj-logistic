@@ -17,7 +17,7 @@ const BannerOne: React.FC = () => {
     loop
     playsInline
     preload="auto"
-   
+    poster="/images/backgrounds/video-banner.webp"
 >
     <source
         src="/assets/video/rj-video.mp4"
