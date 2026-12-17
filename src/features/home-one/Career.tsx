@@ -186,6 +186,10 @@ const industries = [
                                             width={350}
                                             height={430}
                                             alt="RJ Logistic Career"
+                                             style={{
+                                                       
+                                                        objectFit: "cover",
+                                                    }}
                                         />
                                     </div>
                                 </FadeInAdvanced>

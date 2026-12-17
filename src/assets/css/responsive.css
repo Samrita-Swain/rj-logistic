@@ -3287,18 +3287,71 @@
     }
 
 
+}
 
 
+/* Disable About section animations on mobile and tablet */
+/* About section - disable animations on mobile */
+@media (max-width: 767px) {
 
+    .about-three .about-three__left,
+    .about-three .about-three__right,
+    .about-three .about-three__left *,
+    .about-three .about-three__right * {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
 
+    .about-three .about-three__img-box,
+    .about-three .about-three__img,
+    .about-three .about-three__img-2,
+    .about-three .about-three__experience-box,
+    .about-three .about-three__shape-1,
+    .about-three .about-three__shape-2 {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+        animation: none !important;
+    }
 
+     .about-one-image-animation {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+    }
 
+    .about-two__left,
+    .about-two__left > div,
+    .about-two__left img {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+    }
 
+    .about-one .about-one__left,
+    .about-one .about-one__left,
+    .about-one .about-one__left *,
+    .about-one .about-one__left * {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
 
-
-
-
-
-
+    .about-one .about-one__img {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+        animation: none !important;
+    }
 
 }
+
+
+
