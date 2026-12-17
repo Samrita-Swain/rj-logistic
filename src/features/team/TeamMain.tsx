@@ -8,7 +8,7 @@ import Team12 from "@/assets/images/team/Mrs.Jyoti-Jaiswal.webp";
 import Team13 from "@/assets/images/team/Sangram-Sahoo.webp";
 import Team14 from "@/assets/images/team/SajadYousuf.webp";
 import Team15 from "@/assets/images/team/Baban-Parida.webp";
-import Team21 from '@/assets/images/team/team-2-1.jpg';
+// import Team21 from '@/assets/images/team/team-2-1.jpg';
 import Team22 from "@/assets/images/team/Amit-Baranwal.webp";
 import Team23 from "@/assets/images/team/Md.Ansarul-Haque.webp";
 
@@ -85,22 +85,22 @@ const teamData: TeamMember[] = [
         description: "Managing financial operations with precision, ensuring compliance and fiscal responsibility.",
         socials: { facebook: "#", twitter: "#", instagram: "#" }
     },
-    {
-        id: 8,
-        name: "Manish Jaiswal",
-        role: "Logistic Manager",
-        image: Team21,
-        description: "Ensuring smooth logistical operations and efficient coordination across departments.",
-        socials: { facebook: "#", twitter: "#", instagram: "#" }
-    },
-    {
-        id: 9,
-        name: "Pranaya Kumar Ghana",
-        role: "Logistic Manager",
-        image: Team21,
-        description: "A key contributor to our delivery efficiency and operational excellence.",
-        socials: { facebook: "#", twitter: "#", instagram: "#" }
-    },
+    // {
+    //     id: 8,
+    //     name: "Manish Jaiswal",
+    //     role: "Logistic Manager",
+    //     image: Team21,
+    //     description: "Ensuring smooth logistical operations and efficient coordination across departments.",
+    //     socials: { facebook: "#", twitter: "#", instagram: "#" }
+    // },
+    // {
+    //     id: 9,
+    //     name: "Pranaya Kumar Ghana",
+    //     role: "Logistic Manager",
+    //     image: Team21,
+    //     description: "A key contributor to our delivery efficiency and operational excellence.",
+    //     socials: { facebook: "#", twitter: "#", instagram: "#" }
+    // },
 ];
 
 const TeamMain: React.FC = () => {

@@ -9,20 +9,21 @@ const BannerOne: React.FC = () => {
     return (
         <section className="banner-one" id="home">
 
-            {/* Background Video */}
-            <video
-                className="banner-one__video"
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="auto"
-            >
-                <source
-                    src="https://rjlogistic.com/assets/BGVIDEO1-BpUhqziX.mp4"
-                    type="video/mp4"
-                />
-            </video>
+         
+<video
+    className="banner-one__video"
+    autoPlay
+    muted
+    loop
+    playsInline
+    preload="auto"
+   
+>
+    <source
+        src="/assets/video/rj-video.mp4"
+        type="video/mp4"
+    />
+</video>
 
             {/* Black Overlay */}
             <div className="banner-one__overlay"></div>
