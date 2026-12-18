@@ -32,9 +32,9 @@ const teamData: TeamMember[] = [
     {
         id: 1,
         name: "Mr. Amit Baranwal",
-        role: "CFO",
+        role: "Chief Financial Officer (CFO)",
         image: Team22,
-        description: "A visionary leader with over two decades of experience in the logistics industry. Mr. Jaiswal is known for building efficient systems, fostering strong client relationships, and steering strategic growth with a deep commitment to operational excellence.",
+        description: "A Chartered Accountant with over 15 years of experience across hospitality, logistics and mining, Amit Baranwal brings extensive expertise in financial leadership, strategic planning and business transformation. He has held key finance leadership positions with globally recognised hospitality brands, including Accor and Hyatt, developing a strong foundation in financial management, commercial operations and multi-property finance.",
         socials: { facebook: "#", twitter: "#", instagram: "#" }
     },
     {
@@ -63,10 +63,10 @@ const teamData: TeamMember[] = [
     },
     {
         id: 5,
-        name: "Md. Ansarul Haque",
+        name: "Mr. Md. Ansarul Haque",
         role: "Hr Head",
         image: Team23,
-        description: "Steering RJ Logistic Pvt. Ltd. toward growth with strategic leadership and a vision for excellence.",
+        description: "With 35 years of professional experience in Human Resources, Mr. Md. Ansarul Haque brings extensive expertise in HR and Administration, overseeing human resource functions and administrative operations at RJ Logistic.",
         socials: { facebook: "#", twitter: "#", instagram: "#" }
     },
     {
