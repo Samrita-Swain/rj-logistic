@@ -3130,6 +3130,9 @@
 }
 /* Below 991px: Show */
 @media (max-width: 990px) {
+    .services-three__single-inner {
+        height: auto;
+    }
     .site-footer__middle-mobile {
         display: block !important;
         padding: 15px 0;

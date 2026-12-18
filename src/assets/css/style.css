@@ -12646,6 +12646,7 @@ Services Three
   box-shadow: 0px 10px 60px 0px rgb(0 0 0 / 7%);
   transition: transform .8s;
   z-index: 1;
+  height: 400px;
 }
 
 .services-three__single:hover .services-three__single-inner {
@@ -20736,6 +20737,7 @@ Why Choose Two
   padding: 38px;
   border: 1px solid var(--rj-border);
   border-radius: 16px;
+  margin-bottom: 35px;
   box-shadow: 0 8px 30px rgba(16, 45, 80, 0.04);
 }
 

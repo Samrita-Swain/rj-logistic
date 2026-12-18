@@ -157,7 +157,10 @@ const fleetinfrastructure = [
 
 export default function LogisticsOverview() {
   return (
-    <section className="rj-overview">
+    <section
+  className="rj-overview process-one"
+  style={{ background: "#fff" }}
+>
 
       <div className="container">
 
