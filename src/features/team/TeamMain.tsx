@@ -132,66 +132,61 @@ const TeamMain: React.FC = () => {
     return (
         <>
             <section className="team-page">
-                <div className="container">
-                    <div className="row">
-                        {teamData.map((member: TeamMember) => (
-                            <div key={member.id} className="col-xl-3 col-lg-6 col-md-6">
-                                <div className="team-two__single">
-                                    <div className="team-two__img-box">
-                                        <div className="team-two__img">
+    <div className="container">
+        <div className="row">
+            {teamData.map((member: TeamMember) => (
+                <div key={member.id} className="col-xl-3 col-lg-6 col-md-6">
+                    <div
+                        className="team-two__single"
+                        onClick={() => setSelectedMember(member)}
+                        style={{ cursor: "pointer" }}
+                    >
+                        <div className="team-two__img-box">
+                            <div className="team-two__img">
 
-                                            {/* Image click opens popup */}
-                                            <div
-                                                onClick={() => setSelectedMember(member)}
-                                                style={{ cursor: "pointer" }}
-                                            >
-                                                <Image
-                                                    src={member.image}
-                                                    width={300}
-                                                    height={300}
-                                                    alt={member.name}  style={{
-    objectFit: "cover",
-    width: "100%",
-    height: "300px",
-  }}
-                                                />
-                                            </div>
+                                <Image
+                                    src={member.image}
+                                    width={300}
+                                    height={300}
+                                    alt={member.name}
+                                    style={{
+                                        objectFit: "cover",
+                                        width: "100%",
+                                        height: "300px",
+                                    }}
+                                />
 
-                                            <div className="team-two__social">
-                                                <Link href="#" onClick={(e) => e.preventDefault()}><i className="fab fa-facebook-f"></i></Link>
-                                                <Link href="#" onClick={(e) => e.preventDefault()}><i className="fab fa-twitter"></i></Link>
-                                
-                                                <Link href="#" onClick={(e) => e.preventDefault()}><i className="fab fa-instagram"></i></Link>
-                                            </div>
-                                        </div>
-                                    </div>
+                                <div className="team-two__social">
+                                    <Link href="#" onClick={(e) => e.preventDefault()}>
+                                        <i className="fab fa-facebook-f"></i>
+                                    </Link>
 
-                                    <div className="team-two__content">
-                                        <h3 className="team-two__name">
-                                            <button
-                                                type="button"
-                                                onClick={() => setSelectedMember(member)}
-                                                style={{
-                                                    border: "none",
-                                                    background: "transparent",
-                                                    color: "inherit",
-                                                    padding: 0,
-                                                    font: "inherit",
-                                                    cursor: "pointer"
-                                                }}
-                                            >
-                                                {member.name}
-                                            </button>
-                                        </h3>
+                                    <Link href="#" onClick={(e) => e.preventDefault()}>
+                                        <i className="fab fa-twitter"></i>
+                                    </Link>
 
-                                        <p className="team-two__sub-title">{member.role}</p>
-                                    </div>
+                                    <Link href="#" onClick={(e) => e.preventDefault()}>
+                                        <i className="fab fa-instagram"></i>
+                                    </Link>
                                 </div>
                             </div>
-                        ))}
+                        </div>
+
+                        <div className="team-two__content">
+                            <h3 className="team-two__name">
+                                {member.name}
+                            </h3>
+
+                            <p className="team-two__sub-title">
+                                {member.role}
+                            </p>
+                        </div>
                     </div>
                 </div>
-            </section>
+            ))}
+        </div>
+    </div>
+</section>
 
             {/* Team Member Popup */}
             {selectedMember && (
