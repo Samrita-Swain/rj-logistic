@@ -22172,3 +22172,61 @@ padding: 50px 0;
     }
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Additional Social Work Gallery */
+
+.service-details__gallery {
+    margin-top: 45px;
+}
+
+.service-details__gallery-item {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #f5f5f5;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.service-details__gallery-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.service-details__gallery-item:hover .service-details__gallery-img {
+    transform: scale(1.04);
+}
+
+/* Tablet Responsive */
+@media (max-width: 991px) {
+    .service-details__gallery-item {
+        height: 300px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 575px) {
+    .service-details__gallery {
+        margin-top: 30px;
+    }
+
+    .service-details__gallery-item {
+        height: 250px;
+    }
+}
