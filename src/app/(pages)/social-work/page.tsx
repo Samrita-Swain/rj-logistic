@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import DefaultBanner from '@/features/default-banner/DefaultBanner';
 import React from 'react';
 
-import ServiceDetailsImg1 from '@/assets/images/services/social-work.webp';
+import ServiceDetailsImg1 from '@/assets/images/services/Trust-Community-Care-Collage.webp';
 import Image from 'next/image';
 import ServicesSocialWork from '@/features/home-one/ServicesSocialWork';
 import ProjectsMain from '@/features/projects/ProjectsMain';

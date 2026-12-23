@@ -1766,7 +1766,7 @@ xs sidebar
 
 .main-menu .main-menu__list>li>a,
 .stricky-header .main-menu__list>li>a {
-  font-size: 18px;
+  font-size: 16px;
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -22229,4 +22229,381 @@ padding: 50px 0;
     .service-details__gallery-item {
         height: 250px;
     }
+}
+
+
+
+
+
+
+/* ===================================
+   RJ LOGISTICS SCROLL EFFECTS
+=================================== */
+
+:root {
+  --scroll-progress: 0%;
+  --scroll-color: #f27d02;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+/* ===================================
+   CUSTOM SCROLLBAR
+=================================== */
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #f27d02 #101b2a;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101b2a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #f27d02,
+    #d89516
+  );
+  border-radius: 20px;
+  border: 2px solid #101b2a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffffff;
+}
+
+/* ===================================
+   TOP SCROLL PROGRESS BAR
+=================================== */
+
+.scroll-progress-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  z-index: 99999;
+  pointer-events: none;
+}
+
+.scroll-progress-bar {
+  height: 100%;
+  width: var(--scroll-progress);
+  background: linear-gradient(
+    90deg,
+    #d89516,
+    #ffd36b,
+    #e5a928
+  );
+  box-shadow: 0 0 10px rgba(229, 169, 40, 0.6);
+  transition: width 0.08s linear;
+}
+
+/* ===================================
+   BASE REVEAL ANIMATION
+=================================== */
+
+[data-reveal],
+.scroll-reveal {
+  opacity: 0;
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
+    filter 0.8s ease;
+
+  will-change: opacity, transform;
+}
+
+/* Fade Up */
+[data-reveal="up"],
+.scroll-reveal {
+  transform: translate3d(0, 55px, 0);
+}
+
+/* Fade Down */
+[data-reveal="down"] {
+  transform: translate3d(0, -45px, 0);
+}
+
+/* Fade Left */
+[data-reveal="left"] {
+  transform: translate3d(-65px, 0, 0);
+}
+
+/* Fade Right */
+[data-reveal="right"] {
+  transform: translate3d(65px, 0, 0);
+}
+
+/* Zoom */
+[data-reveal="zoom"] {
+  transform: scale(0.88);
+}
+
+/* Blur */
+[data-reveal="blur"] {
+  transform: translateY(30px);
+  filter: blur(8px);
+}
+
+/* Visible State */
+[data-reveal].is-visible,
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  filter: blur(0);
+}
+
+/* ===================================
+   STAGGER ANIMATION
+=================================== */
+
+[data-stagger] > * {
+  opacity: 0;
+  transform: translateY(35px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+[data-stagger].is-visible > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+[data-stagger].is-visible > *:nth-child(1) {
+  transition-delay: 0.1s;
+}
+
+[data-stagger].is-visible > *:nth-child(2) {
+  transition-delay: 0.2s;
+}
+
+[data-stagger].is-visible > *:nth-child(3) {
+  transition-delay: 0.3s;
+}
+
+[data-stagger].is-visible > *:nth-child(4) {
+  transition-delay: 0.4s;
+}
+
+[data-stagger].is-visible > *:nth-child(5) {
+  transition-delay: 0.5s;
+}
+
+[data-stagger].is-visible > *:nth-child(6) {
+  transition-delay: 0.6s;
+}
+
+/* ===================================
+   REDUCED MOTION ACCESSIBILITY
+=================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-reveal],
+  .scroll-reveal,
+  [data-stagger] > * {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: none;
+  }
+}
+
+/* Mobile optimization */
+@media (max-width: 767px) {
+  [data-reveal="left"],
+  [data-reveal="right"] {
+    transform: translateY(35px);
+  }
+
+  [data-reveal],
+  .scroll-reveal {
+    transition-duration: 0.65s;
+  }
+
+  ::-webkit-scrollbar {
+    width: 5px;
+  }
+}
+
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+
+
+
+
+/* =========================================
+   WORKING PROCESS - STABLE STEP POSITIONS
+========================================= */
+
+.process-one--step-scroll {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Keep all four step positions stable */
+
+.process-one--step-scroll .process-one__list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+    min-height: 270px;
+    gap: 15px;
+}
+
+/* Individual step */
+
+.process-one--step-scroll .process-one__list li {
+    width: 100%;
+    min-width: 0;
+    position: relative;
+    will-change: transform, opacity;
+}
+
+/* Keep icon alignment consistent */
+
+.process-one--step-scroll .process-one__icon {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Progress bar */
+
+.process-scroll-progress {
+    max-width: 420px;
+    width: 100%;
+    margin: 35px auto 0;
+}
+
+.process-scroll-progress__info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    color: #173c43;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.process-scroll-progress__track {
+    height: 5px;
+    width: 100%;
+    background: rgba(20, 55, 62, 0.12);
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.process-scroll-progress__bar {
+    height: 100%;
+    background: #ee850d;
+    border-radius: 30px;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+
+    .process-one--step-scroll .process-one__list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 35px;
+        min-height: 480px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    .process-one--step-scroll {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .process-one--step-scroll .process-one__list {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        min-height: 650px;
+    }
+
+    .process-one--step-scroll .process-one__list li {
+        width: 100%;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    .process-one--step-scroll .process-one__icon {
+        margin: 0 auto;
+    }
+
+    .process-one--step-scroll .process-one__shpae-1 {
+        display: none;
+    }
+
+    .process-one--step-scroll .process-one__title {
+        font-size: 19px;
+        line-height: 1.5;
+        margin-top: 15px;
+    }
+
+    .process-one--step-scroll .process-one__text {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .process-scroll-progress {
+        margin-top: 25px;
+        max-width: 100%;
+    }
+
+}
+
+/* Small mobile */
+
+@media (max-width: 480px) {
+
+    .process-one--step-scroll .process-one__list {
+        min-height: 700px;
+    }
+
+    .process-one--step-scroll .process-one__title {
+        font-size: 17px;
+    }
+
+    .process-one--step-scroll .process-one__text {
+        font-size: 13px;
+    }
+
 }

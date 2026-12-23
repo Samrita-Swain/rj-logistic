@@ -1,53 +1,63 @@
+
 import FooterOne from '@/components/footers/FooterOne';
 import HeaderOne from '@/components/headers/HeaderOne';
 import StrickyHeader from '@/components/headers/StrickyHeader';
+
+import ScrollReveal from '@/components/ScrollReveal';
+
 import AboutOne from '@/features/home-one/AboutOne';
 import BannerOne from '@/features/home-one/BannerOne';
-import BlogOne from '@/features/home-one/BlogOne';
-import BrandOne from '@/features/home-one/BrandOne';
-import CounterOne from '@/features/home-one/CounterOne';
-import DownloadAppOne from '@/features/home-one/DownloadAppOne';
 import FaqOne from '@/features/home-one/FaqOne';
 import ProcessOne from '@/features/home-one/ProcessOne';
-import ProjectOne from '@/features/home-one/ProjectOne';
-import ServicesOne from '@/features/home-one/ServicesOne';
-import SkillOne from '@/features/home-one/SkillOne';
-import SlidingTextOne from '@/features/home-one/SlidingTextOne';
-import TeamOne from '@/features/home-one/TeamOne';
-import TestimonialOne from '@/features/home-one/TestimonialOne';
-import VideoOne from '@/features/home-one/VideoOne';
-import WhyChooseOne from '@/features/home-one/WhyChooseOne';
-import React from 'react';
 import ServicesTwo from '@/features/home-one/ServicesTwo';
+import SkillOne from '@/features/home-one/SkillOne';
+import TeamOne from '@/features/home-one/TeamOne';
 import TestimonialTwo from '@/features/home-one/TestimonialTwo';
 
-const page = () => {
+const Page = () => {
   return (
-    <div className="page-wrapper">
-      <HeaderOne />
-      <BannerOne />
-      <AboutOne />
-      {/* <SlidingTextOne /> */}
-      <ServicesTwo />
-      {/* <ServicesOne /> */}
-      <SkillOne />
-      {/* <ProjectOne /> */}
-      
-      <ProcessOne />
-      <TestimonialTwo />
-      {/* <TestimonialOne /> */}
-      {/* <WhyChooseOne /> */}
-      {/* <CounterOne /> */}
-      {/* <VideoOne /> */}
-      <TeamOne />
-      <FaqOne />
-      {/* <DownloadAppOne />
-      <BlogOne />
-      <BrandOne /> */}
-      <FooterOne />
-      <StrickyHeader />
-    </div>
+    
+<div className="page-wrapper">
+
+  <HeaderOne />
+
+  <BannerOne />
+
+  <ScrollReveal type="left">
+    <AboutOne />
+  </ScrollReveal>
+
+  <ScrollReveal type="zoom" delay={0.1}>
+    <ServicesTwo />
+  </ScrollReveal>
+
+  <ScrollReveal type="right">
+    <SkillOne />
+  </ScrollReveal>
+
+  <ScrollReveal type="up">
+    <ProcessOne />
+  </ScrollReveal>
+
+  <ScrollReveal type="blur">
+    <TestimonialTwo />
+  </ScrollReveal>
+
+  <ScrollReveal type="rotate">
+    <TeamOne />
+  </ScrollReveal>
+
+  <ScrollReveal type="fade">
+    <FaqOne />
+  </ScrollReveal>
+
+  <FooterOne />
+
+  <StrickyHeader />
+
+</div>
+
   );
 };
 
-export default page;
+export default Page;
