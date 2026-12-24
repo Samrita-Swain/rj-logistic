@@ -29,16 +29,9 @@ type TeamMember = {
 };
 
 const teamData: TeamMember[] = [
+ 
     {
         id: 1,
-        name: "Mr. Amit Baranwal",
-        role: "Chief Financial Officer (CFO)",
-        image: Team22,
-        description: "A Chartered Accountant with over 15 years of experience across hospitality, logistics and mining, Amit Baranwal brings extensive expertise in financial leadership, strategic planning and business transformation. He has held key finance leadership positions with globally recognised hospitality brands, including Accor and Hyatt, developing a strong foundation in financial management, commercial operations and multi-property finance.",
-        socials: { facebook: "#", twitter: "#", instagram: "#" }
-    },
-    {
-        id: 2,
         name: "Mr. Arun Jaiswal",
         role: "Director",
         image: Team11,
@@ -46,11 +39,19 @@ const teamData: TeamMember[] = [
         socials: { facebook: "#", twitter: "#", instagram: "#" }
     },
     {
-        id: 3,
+        id: 2,
         name: "Mrs. Jyoti Jaiswal",
         role: "Director",
         image: Team12,
         description: "An innovation-driven strategist passionate about process improvement and digital transformation. Mrs. Jaiswal brings a unique blend of business acumen and people-centric leadership, ensuring sustainable growth and operational agility.",
+        socials: { facebook: "#", twitter: "#", instagram: "#" }
+    },
+       {
+        id: 3,
+        name: "Mr. Amit Baranwal",
+        role: "Chief Financial Officer (CFO)",
+        image: Team22,
+        description: "A Chartered Accountant with over 15 years of experience across hospitality, logistics and mining, Amit Baranwal brings extensive expertise in financial leadership, strategic planning and business transformation. He has held key finance leadership positions with globally recognised hospitality brands, including Accor and Hyatt, developing a strong foundation in financial management, commercial operations and multi-property finance.",
         socials: { facebook: "#", twitter: "#", instagram: "#" }
     },
     {

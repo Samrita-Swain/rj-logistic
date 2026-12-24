@@ -31,19 +31,9 @@ type TeamMember = {
 };
 
 const teamMembersData: TeamMember[] = [
+  
     {
         id: 1,
-        name: "Mr. Amit Baranwal",
-        role: "CFO",
-        image: Team16,
-        socials: [
-            { id: 1, icon: "fab fa-facebook-f", url: "#" },
-            { id: 2, icon: "fab fa-twitter", url: "#" },
-            { id: 4, icon: "fab fa-instagram", url: "#" },
-        ],
-    },
-    {
-        id: 2,
         name: "Mr. Arun Jaiswal",
         role: "Director",
         image: Team11,
@@ -54,10 +44,21 @@ const teamMembersData: TeamMember[] = [
         ],
     },
     {
-        id: 3,
+        id: 2,
         name: "Mrs. Jyoti Jaiswal",
         role: "Director",
         image: Team12,
+        socials: [
+            { id: 1, icon: "fab fa-facebook-f", url: "#" },
+            { id: 2, icon: "fab fa-twitter", url: "#" },
+            { id: 4, icon: "fab fa-instagram", url: "#" },
+        ],
+    },
+      {
+        id: 3,
+        name: "Mr. Amit Baranwal",
+        role: "Chief Financial Officer (CFO)",
+        image: Team16,
         socials: [
             { id: 1, icon: "fab fa-facebook-f", url: "#" },
             { id: 2, icon: "fab fa-twitter", url: "#" },
