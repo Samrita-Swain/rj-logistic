@@ -22693,3 +22693,384 @@ body {
         animation: none;
     }
 }
+
+
+
+/* ==========================================
+   RJ LOGISTICS - SCROLL REVEAL ANIMATIONS
+========================================== */
+
+/* Initial hidden state */
+
+.rj-overview .rj-animate {
+    opacity: 0;
+    transform: translate3d(0, 45px, 0);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+}
+
+/* Visible state */
+
+.rj-overview .rj-animate.rj-show {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+}
+
+/* Main section heading */
+
+.rj-overview .rj-section-heading {
+    transition-duration: 1s;
+}
+
+/* Block headings */
+
+.rj-overview .rj-block-heading {
+    transition-duration: 0.8s;
+}
+
+/* Core values */
+
+.rj-overview .rj-value-item {
+    transition-duration: 0.75s;
+}
+
+/* Services cards */
+
+.rj-overview .rj-service-card {
+    transition-duration: 0.85s;
+}
+
+/* Industries cards */
+
+.rj-overview .rj-industry-card {
+    transition-duration: 0.8s;
+}
+
+/* Fleet cards */
+
+.rj-overview .rj-fleet-card {
+    transition-duration: 0.8s;
+}
+
+/* Smooth animation for icons */
+
+.rj-overview .rj-value-icon,
+.rj-overview .rj-service-icon,
+.rj-overview .rj-industry-icon,
+.rj-overview .rj-fleet-icon {
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .rj-overview .rj-animate,
+    .rj-overview .rj-animate.rj-show {
+        opacity: 1;
+        transform: none;
+        transition: none;
+        will-change: auto;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+    .rj-overview .rj-animate {
+        transform: translate3d(0, 25px, 0);
+        transition-duration: 0.65s;
+    }
+}
+
+
+
+/* ==========================================
+   CAREER PAGE - FULL SCROLL ANIMATIONS
+========================================== */
+
+/* Initial state */
+
+.career-page-wrapper .career-reveal {
+    opacity: 0;
+    transform: translate3d(0, 45px, 0);
+    transition:
+        opacity 0.85s ease,
+        transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+}
+
+/* Active state */
+
+.career-page-wrapper .career-reveal.career-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+}
+
+/* Left image */
+
+.career-page-wrapper .about-one__left {
+    transform: translate3d(-55px, 0, 0);
+    transition-duration: 1.1s;
+}
+
+/* Right content */
+
+.career-page-wrapper .about-one__right {
+    transform: translate3d(55px, 0, 0);
+    transition-duration: 1s;
+}
+
+/* Section titles */
+
+.career-page-wrapper .section-title {
+    transition-duration: 0.9s;
+}
+
+/* Paragraphs */
+
+.career-page-wrapper .about-one__text {
+    transition-duration: 1s;
+}
+
+/* Block headings */
+
+.career-page-wrapper .rj-block-heading {
+    transition-duration: 0.9s;
+}
+
+/* Future cards */
+
+.career-page-wrapper .rj-industry-card {
+    transition-duration: 0.85s;
+}
+
+/* Card hover effect */
+
+.career-page-wrapper .rj-industry-card {
+    transition:
+        opacity 0.85s ease,
+        transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+/* Modal overlay */
+
+.career-popup-animate {
+    animation: careerOverlayIn 0.35s ease both;
+}
+
+/* Modal entrance */
+
+.career-popup-animate .career-modal,
+.career-popup-animate .career-success-modal {
+    animation: careerModalIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Modal overlay animation */
+
+@keyframes careerOverlayIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Modal zoom animation */
+
+@keyframes careerModalIn {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 30px, 0) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+}
+
+/* Button hover */
+
+.career-page-wrapper .career-apply-btn,
+.career-page-wrapper .career-submit-btn {
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Image hover */
+
+.career-page-wrapper .about-one__img {
+    overflow: hidden;
+}
+
+.career-page-wrapper .about-one__img img {
+    transition: transform 0.8s ease;
+}
+
+.career-page-wrapper .about-one__img:hover img {
+    transform: scale(1.04);
+}
+
+/* Mobile optimization */
+
+@media (max-width: 767px) {
+
+    .career-page-wrapper .career-reveal {
+        transform: translate3d(0, 25px, 0);
+        transition-duration: 0.65s;
+    }
+
+    .career-page-wrapper .about-one__left,
+    .career-page-wrapper .about-one__right {
+        transform: translate3d(0, 25px, 0);
+    }
+
+    .career-popup-animate .career-modal,
+    .career-popup-animate .career-success-modal {
+        animation-duration: 0.4s;
+    }
+
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .career-page-wrapper .career-reveal,
+    .career-page-wrapper .career-reveal.career-visible,
+    .career-popup-animate,
+    .career-popup-animate .career-modal,
+    .career-popup-animate .career-success-modal {
+        opacity: 1;
+        transform: none;
+        animation: none;
+        transition: none;
+        will-change: auto;
+    }
+
+}
+
+
+
+/* =========================================================
+   RJ CARDS - HOVER + ICON DRAW ANIMATION (add-on)
+   Paste at the END of your existing CSS file.
+   No class or id names are changed.
+   ========================================================= */
+
+.rj-overview {
+  --rjh-card: #062f3a;      /* card colour on hover */
+  --rjh-title: #ffffff;     /* title on hover */
+  --rjh-text: #c3cfe2;      /* description on hover */
+  --rjh-icon-bg: #f27d02;   /* icon box on hover */
+  --rjh-icon: #fff;      /* icon lines on hover */
+  --rjh-ease: cubic-bezier(0.22, 0.8, 0.25, 1);
+}
+
+/* ---------- 1. Smooth colour change (0.3s) ---------- */
+.rj-overview :is(.rj-value-item, .rj-service-card, .rj-industry-card, .rj-fleet-card) {
+  --d: 0s;
+  border-radius: 16px;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.rj-overview :is(.rj-value-icon, .rj-service-icon, .rj-industry-icon, .rj-fleet-icon),
+.rj-overview :is(.rj-value-item, .rj-service-card, .rj-industry-card, .rj-fleet-card)
+  :is(h4, p, li, .rj-service-number, .rj-industry-index, .rj-list-dot, .rj-industry-line) {
+  transition: background 0.3s, color 0.3s;
+}
+
+/* ---------- 2. Card hover ---------- */
+.rj-overview :is(.rj-value-item, .rj-industry-card, .rj-fleet-card):hover {
+  background: var(--rjh-card) !important;
+  border-color: transparent !important;
+  transform: none !important;
+}
+
+.rj-overview :is(.rj-value-item, .rj-industry-card, .rj-fleet-card):hover h4 {
+  color: var(--rjh-title) !important;
+}
+
+.rj-overview :is(.rj-value-item, .rj-industry-card, .rj-fleet-card):hover
+  :is(p, li, .rj-service-number, .rj-industry-index) {
+  color: var(--rjh-text) !important;
+}
+
+.rj-overview .rj-service-card:hover .rj-list-dot,
+.rj-overview .rj-industry-card:hover .rj-industry-line {
+  background: var(--rjh-icon-bg) !important;
+}
+
+/* ---------- 3. Icon box turns yellow ---------- */
+.rj-overview :is(.rj-value-item, .rj-service-card, .rj-industry-card, .rj-fleet-card):hover
+  :is(.rj-value-icon, .rj-service-icon, .rj-industry-icon, .rj-fleet-icon) {
+  background: var(--rjh-icon-bg) !important;
+  color: var(--rjh-icon) !important;
+  transform: none !important;
+}
+
+.rj-overview :is(.rj-value-item, .rj-service-card, .rj-industry-card, .rj-fleet-card):hover
+  :is(.rj-value-icon, .rj-service-icon, .rj-industry-icon, .rj-fleet-icon) svg {
+  color: var(--rjh-icon) !important;
+  stroke: currentColor !important;
+  transform: none !important;
+}
+
+/* ---------- 4. Icon lines draw themselves on hover ---------- */
+/* [pathLength] is added by the small JS snippet */
+.rj-overview svg [pathLength="1"] {
+  stroke-dasharray: 1 1;
+}
+
+.rj-overview :is(.rj-value-item, .rj-service-card, .rj-industry-card, .rj-fleet-card):hover svg > * {
+  animation: rj-icon-draw 0.8s ease 1;
+}
+
+@keyframes rj-icon-draw {
+  from { stroke-dashoffset: 1; }
+  to   { stroke-dashoffset: 0; }
+}
+
+/* ---------- 5. Scroll-in: cards rise one by one, icons draw ---------- */
+.rj-overview :is(.rj-value-item, .rj-service-card, .rj-industry-card, .rj-fleet-card).rj-animate:not(.rj-show) {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: none;
+}
+
+.rj-overview .rj-animate:not(.rj-show) svg > * {
+  stroke-dashoffset: 1;
+}
+
+.rj-overview :is(.rj-value-item, .rj-service-card, .rj-industry-card, .rj-fleet-card).rj-animate.rj-show {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.6s var(--d), transform 0.7s var(--rjh-ease) var(--d),
+    background 0.3s, border-color 0.3s;
+}
+
+.rj-overview .rj-animate.rj-show svg > * {
+  transition: stroke-dashoffset 1.1s ease calc(var(--d) + 0.2s);
+}
+
+.rj-overview :is(.rj-value-item, .rj-service-card, .rj-industry-card, .rj-fleet-card):nth-child(2) { --d: 0.1s; }
+.rj-overview :is(.rj-value-item, .rj-service-card, .rj-industry-card, .rj-fleet-card):nth-child(3) { --d: 0.2s; }
+.rj-overview :is(.rj-value-item, .rj-service-card, .rj-industry-card, .rj-fleet-card):nth-child(4) { --d: 0.3s; }
+.rj-overview :is(.rj-value-item, .rj-service-card, .rj-industry-card, .rj-fleet-card):nth-child(5) { --d: 0.4s; }
+
+/* ---------- 6. Respect "reduce motion" setting ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .rj-overview *,
+  .rj-overview .rj-animate {
+    transition: none !important;
+    animation: none !important;
+  }
+}

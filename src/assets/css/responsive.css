@@ -994,6 +994,12 @@
 
 /* Mobile Layout: 320px. */
 @media only screen and (max-width: 767px) {
+    .team-one__carousel-wrapper{
+        padding: 0 30px;
+    }
+    .team-one__carousel-wrapper{
+        padding: 15px;
+    }
     .services-two__content{
         height: auto !important;
     }

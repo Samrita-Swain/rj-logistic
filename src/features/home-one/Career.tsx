@@ -1,11 +1,12 @@
 
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import AboutTwoImg1 from "@/assets/images/resources/rj-01.png";
 import FadeInAdvanced from "@/components/elements/FadeInAdvanced";
 import Image from "next/image";
 import TextAnimation from "@/components/elements/TextAnimation";
+
 import {
   TrendingUp,
   ShieldCheck,
@@ -30,6 +31,50 @@ const Career: React.FC = () => {
     });
 
     const [resume, setResume] = useState<File | null>(null);
+
+    const careerRef = useRef<HTMLDivElement>(null);
+
+    // Scroll Animation
+    useEffect(() => {
+        const section = careerRef.current;
+        if (!section) return;
+
+        const elements = section.querySelectorAll<HTMLElement>(
+            [
+                ".about-one__left",
+                ".about-one__right",
+                ".section-title",
+                ".about-one__text",
+                ".about-one__right > div",
+                ".about-one__btn-and-author-box",
+                ".rj-block-heading",
+                ".rj-industry-card",
+            ].join(",")
+        );
+
+        elements.forEach((element) => {
+            element.classList.add("career-reveal");
+        });
+
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("career-visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            {
+                threshold: 0.12,
+                rootMargin: "0px 0px -40px 0px",
+            }
+        );
+
+        elements.forEach((element) => observer.observe(element));
+
+        return () => observer.disconnect();
+    }, []);
 
     // Handle Form Inputs
     const handleInputChange = (
@@ -134,47 +179,51 @@ const Career: React.FC = () => {
         }
     };
 
-const industries = [
-  {
-    icon: TrendingUp,
-    title: "Professional Growth",
-    description: "We offer continuous learning and mentorship opportunities to help you climb the professional ladder.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Stability & Security",
-    description: "With over a decade of consistent growth, we offer long-term stability and structured career paths.",
-  },
-  {
-    icon: Zap,
-    title: "Hands-On Experience",
-    description: "Be part of real-time logistics operations and decision-making that shape the supply chain industry.",
-  },
-  {
-    icon: GraduationCap,
-    title: "Skill Development",
-    description: "Get trained in tools, technologies, and processes used across modern logistics and fleet management.",
-  },
-  {
-    icon: HeartPulse,
-    title: "Employee Wellness",
-    description: "We prioritize employee safety, well-being, and provide access to health benefits and support programs.",
-  },
-  {
-    icon: Users,
-    title: "Collaborative Culture",
-    description: "Work in a respectful, team-first environment that values innovation, trust, and open communication.",
-  },
-];
+    const industries = [
+        {
+            icon: TrendingUp,
+            title: "Professional Growth",
+            description: "We offer continuous learning and mentorship opportunities to help you climb the professional ladder.",
+        },
+        {
+            icon: ShieldCheck,
+            title: "Stability & Security",
+            description: "With over a decade of consistent growth, we offer long-term stability and structured career paths.",
+        },
+        {
+            icon: Zap,
+            title: "Hands-On Experience",
+            description: "Be part of real-time logistics operations and decision-making that shape the supply chain industry.",
+        },
+        {
+            icon: GraduationCap,
+            title: "Skill Development",
+            description: "Get trained in tools, technologies, and processes used across modern logistics and fleet management.",
+        },
+        {
+            icon: HeartPulse,
+            title: "Employee Wellness",
+            description: "We prioritize employee safety, well-being, and provide access to health benefits and support programs.",
+        },
+        {
+            icon: Users,
+            title: "Collaborative Culture",
+            description: "Work in a respectful, team-first environment that values innovation, trust, and open communication.",
+        },
+    ];
 
     return (
-        <>
+        <div ref={careerRef} className="career-page-wrapper">
+
+            {/* ABOUT / CAREER INTRO */}
+
             <section className="about-one" id="about">
                 <div className="container">
                     <div className="row">
 
                         <div className="col-xl-6">
                             <div className="about-one__left">
+
                                 <FadeInAdvanced
                                     variant={"slideInLeft"}
                                     delay={100}
@@ -186,13 +235,13 @@ const industries = [
                                             width={350}
                                             height={430}
                                             alt="RJ Logistic Career"
-                                             style={{
-                                                       
-                                                        objectFit: "cover",
-                                                    }}
+                                            style={{
+                                                objectFit: "cover",
+                                            }}
                                         />
                                     </div>
                                 </FadeInAdvanced>
+
                             </div>
                         </div>
 
@@ -208,8 +257,8 @@ const industries = [
                                     </div>
 
                                     <h3 className="section-title__title">
-                                         Join Our Team at <br />
-                                            <span>RJ Logistic Pvt. Ltd.</span>
+                                        Join Our Team at <br />
+                                        <span>RJ Logistic Pvt. Ltd.</span>
                                     </h3>
 
                                 </div>
@@ -270,71 +319,95 @@ const industries = [
                 </div>
             </section>
 
+            {/* OUR CULTURE */}
+
             <section className="about-one" id="about">
                 <div className="container">
+
                     <div className="section-title text-center sec-title-animation animation-style1">
-                    
-                    <h3 className="section-title__title" style={{ marginBottom: "20px" }}>
-                         Our 
+
+                        <h3 className="section-title__title" style={{ marginBottom: "20px" }}>
+                            Our
                             <span> Culture</span>?
-                    </h3>
-                    <p>At RJ Logistic, we believe in teamwork, innovation, and continuous learning. We foster a work environment that encourages open communication, trust, and mutual respect.
-<br />
-We value people who are passionate about logistics, tech-savvy, and driven to make a real impact.</p>
-                </div>
+                        </h3>
+
+                        <p>
+                            At RJ Logistic, we believe in teamwork, innovation, and continuous learning. We foster a work environment that encourages open communication, trust, and mutual respect.
+                            <br />
+                            We value people who are passionate about logistics, tech-savvy, and driven to make a real impact.
+                        </p>
+
+                    </div>
+
                 </div>
             </section>
+
+            {/* FUTURE WITH RJ LOGISTIC */}
+
             <section>
                 <div className="container">
-                    <div className="rj-industries-section rj-services-section ">
-          <div className="rj-block-heading">
-            <div>
-                <div className="section-title__tagline-box">
-                        
-                        <h6 className="section-title__tagline">BUILDING BRIGHTER FUTURES</h6>
-                        
+
+                    <div className="rj-industries-section rj-services-section">
+
+                        <div className="rj-block-heading">
+                            <div>
+
+                                <div className="section-title__tagline-box">
+                                    <h6 className="section-title__tagline">
+                                        BUILDING BRIGHTER FUTURES
+                                    </h6>
+                                </div>
+
+                                <h3 className="section-title__title">
+                                    Your Future with
+                                    <span> RJ Logistic</span>
+                                </h3>
+
+                                <p>
+                                    When you join RJ Logistic Pvt. Ltd., you invest in a brighter, stable, and skill-enhancing future.
+                                </p>
+
+                            </div>
+                        </div>
+
+                        <div className="rj-future-grid">
+
+                            {industries.map((industry, index) => {
+                                const Icon = industry.icon;
+
+                                return (
+                                    <div className="rj-industry-card" key={industry.title}>
+
+                                        <span className="rj-industry-index">
+                                            0{index + 1}
+                                        </span>
+
+                                        <div className="rj-industry-icon">
+                                            <Icon size={27} strokeWidth={1.7} />
+                                        </div>
+
+                                        <h4>{industry.title}</h4>
+
+                                        <p>{industry.description}</p>
+
+                                        <div className="rj-industry-line" />
+
+                                    </div>
+                                );
+                            })}
+
+                        </div>
+
                     </div>
-                     <h3 className="section-title__title">
-                        Your Future with  
-                            <span> RJ Logistic</span>
-                    </h3>
-                    <p>When you join RJ Logistic Pvt. Ltd., you invest in a brighter, stable, and skill-enhancing future.</p>
-              
-            </div>
-            
-          </div>
 
-          <div className="rj-future-grid">
-            {industries.map((industry, index) => {
-              const Icon = industry.icon;
-
-              return (
-                <div className="rj-industry-card" key={industry.title}>
-                  <span className="rj-industry-index">
-                    0{index + 1}
-                  </span>
-
-                  <div className="rj-industry-icon">
-                    <Icon size={27} strokeWidth={1.7} />
-                  </div>
-
-                  <h4>{industry.title}</h4>
-                  <p>{industry.description}</p>
-
-                  <div className="rj-industry-line" />
-                </div>
-              );
-            })}
-          </div>
-        </div>
                 </div>
             </section>
 
-            {/* Career Application Form Popup */}
+            {/* CAREER APPLICATION FORM POPUP */}
 
             {isFormOpen && (
                 <div
-                    className="career-modal-overlay"
+                    className="career-modal-overlay career-popup-animate"
                     onClick={() => {
                         if (!isSubmitting) {
                             setIsFormOpen(false);
@@ -383,8 +456,6 @@ We value people who are passionate about logistics, tech-savvy, and driven to ma
 
                             <div className="career-form-grid">
 
-                                {/* Full Name */}
-
                                 <div className="career-form-group">
                                     <label htmlFor="career-fullName">
                                         Full Name <span>*</span>
@@ -402,8 +473,6 @@ We value people who are passionate about logistics, tech-savvy, and driven to ma
                                     />
                                 </div>
 
-                                {/* Email */}
-
                                 <div className="career-form-group">
                                     <label htmlFor="career-email">
                                         Email Address <span>*</span>
@@ -420,8 +489,6 @@ We value people who are passionate about logistics, tech-savvy, and driven to ma
                                         maxLength={254}
                                     />
                                 </div>
-
-                                {/* Phone */}
 
                                 <div className="career-form-group">
                                     <label htmlFor="career-phone">
@@ -441,8 +508,6 @@ We value people who are passionate about logistics, tech-savvy, and driven to ma
                                     />
                                 </div>
 
-                                {/* Education */}
-
                                 <div className="career-form-group">
                                     <label htmlFor="career-education">
                                         Education Details <span>*</span>
@@ -459,8 +524,6 @@ We value people who are passionate about logistics, tech-savvy, and driven to ma
                                         maxLength={200}
                                     />
                                 </div>
-
-                                {/* Resume Upload */}
 
                                 <div className="career-form-group career-upload-group">
 
@@ -502,8 +565,6 @@ We value people who are passionate about logistics, tech-savvy, and driven to ma
 
                             </div>
 
-                            {/* Error Message */}
-
                             {errorMessage && (
                                 <div
                                     className="career-form-error"
@@ -512,8 +573,6 @@ We value people who are passionate about logistics, tech-savvy, and driven to ma
                                     {errorMessage}
                                 </div>
                             )}
-
-                            {/* Submit Button */}
 
                             <button
                                 type="submit"
@@ -540,10 +599,10 @@ We value people who are passionate about logistics, tech-savvy, and driven to ma
                 </div>
             )}
 
-            {/* Application Success Popup */}
+            {/* APPLICATION SUCCESS POPUP */}
 
             {isSuccessOpen && (
-                <div className="career-modal-overlay">
+                <div className="career-modal-overlay career-popup-animate">
 
                     <div
                         className="career-success-modal"
@@ -591,7 +650,7 @@ We value people who are passionate about logistics, tech-savvy, and driven to ma
                 </div>
             )}
 
-        </>
+        </div>
     );
 };
 

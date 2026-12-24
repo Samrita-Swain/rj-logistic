@@ -1,10 +1,12 @@
 
+"use client";
+
+import { useEffect, useRef } from "react";
+
 import {
   ShieldCheck,
-
   Pickaxe,
   TrainFront,
-
   FileCheck,
   Mountain,
   Factory,
@@ -20,8 +22,8 @@ import {
   Gauge,
   Warehouse,
 } from "lucide-react";
-import TextAnimation from "@/components/elements/TextAnimation";
 
+import TextAnimation from "@/components/elements/TextAnimation";
 
 const coreValues = [
   {
@@ -130,7 +132,6 @@ const industries = [
   },
 ];
 
-
 const fleetinfrastructure = [
   {
     icon: Truck,
@@ -154,28 +155,77 @@ const fleetinfrastructure = [
   },
 ];
 
-
 export default function LogisticsOverview() {
+  const sectionRef = useRef<HTMLElement | null>(null);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+
+    if (!section) return;
+
+    const elements = section.querySelectorAll<HTMLElement>(
+      [
+        ".rj-section-heading",
+        ".rj-block-heading",
+        ".rj-value-item",
+        ".rj-service-card",
+        ".rj-industry-card",
+        ".rj-fleet-card",
+      ].join(",")
+    );
+section
+  .querySelectorAll<SVGElement>(
+    "svg path, svg circle, svg rect, svg line, svg polyline, svg polygon, svg ellipse"
+  )
+  .forEach((shape) => shape.setAttribute("pathLength", "1"));
+    elements.forEach((element) => {
+      element.classList.add("rj-animate");
+    });
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const element = entry.target as HTMLElement;
+
+            element.classList.add("rj-show");
+
+            observer.unobserve(element);
+          }
+        });
+      },
+      {
+        threshold: 0.12,
+        rootMargin: "0px 0px -40px 0px",
+      }
+    );
+
+    elements.forEach((element) => observer.observe(element));
+
+    return () => {
+      observer.disconnect();
+    };
+  }, []);
+
   return (
     <section
-  className="rj-overview process-one"
-  style={{ background: "#fff" }}
->
-
+      ref={sectionRef}
+      className="rj-overview process-one"
+      style={{ background: "#fff" }}
+    >
       <div className="container">
 
         {/* SECTION INTRO */}
         <div className="rj-section-heading">
-          
-<div className="section-title__tagline-box">
-                        
-                        <h6 className="section-title__tagline">OUR EXPERTISE</h6>
-                        
-                    </div>
-                    <h3 className="section-title__title">
-                         Logistics Solutions Built on<br />
-                            <span>Trust & Excellence.</span>
-                    </h3>
+
+          <div className="section-title__tagline-box">
+            <h6 className="section-title__tagline">OUR EXPERTISE</h6>
+          </div>
+
+          <h3 className="section-title__title">
+            Logistics Solutions Built on<br />
+            <span>Trust & Excellence.</span>
+          </h3>
 
           <p>
             Delivering dependable transportation, mining logistics and
@@ -185,23 +235,26 @@ export default function LogisticsOverview() {
 
         {/* CORE VALUES */}
         <div className="rj-values-section">
+
           <div className="rj-block-heading">
             <div>
-                <div className="section-title__tagline-box">
-                        
-                        <h6 className="section-title__tagline">WHAT DRIVES US</h6>
-                        
-                    </div>
-                     <h3 className="section-title__title">
-                         Our Core  
-                            <span> Values</span>
-                    </h3>
+              <div className="section-title__tagline-box">
+                <h6 className="section-title__tagline">
+                  WHAT DRIVES US
+                </h6>
+              </div>
+
+              <h3 className="section-title__title">
+                Our Core
+                <span> Values</span>
+              </h3>
             </div>
+
             <span className="rj-block-number">01 / VALUES</span>
           </div>
 
           <div className="rj-values-grid">
-            {coreValues.map((item, index) => {
+            {coreValues.map((item) => {
               const Icon = item.icon;
 
               return (
@@ -222,19 +275,21 @@ export default function LogisticsOverview() {
 
         {/* SPECIALIZED SERVICES */}
         <div className="rj-services-section">
+
           <div className="rj-block-heading">
             <div>
-                <div className="section-title__tagline-box">
-                        
-                        <h6 className="section-title__tagline">WHAT WE DO</h6>
-                        
-                    </div>
-                     <h3 className="section-title__title">
-                        Our Specialized  
-                            <span> Services</span>
-                    </h3>
-             
+              <div className="section-title__tagline-box">
+                <h6 className="section-title__tagline">
+                  WHAT WE DO
+                </h6>
+              </div>
+
+              <h3 className="section-title__title">
+                Our Specialized
+                <span> Services</span>
+              </h3>
             </div>
+
             <span className="rj-block-number">02 / SERVICES</span>
           </div>
 
@@ -243,7 +298,10 @@ export default function LogisticsOverview() {
               const Icon = service.icon;
 
               return (
-                <article className="rj-service-card" key={service.number}>
+                <article
+                  className="rj-service-card"
+                  key={service.number}
+                >
                   <div className="rj-service-top">
                     <div className="rj-service-icon">
                       <Icon size={25} strokeWidth={1.8} />
@@ -264,8 +322,6 @@ export default function LogisticsOverview() {
                       </li>
                     ))}
                   </ul>
-
-                 
                 </article>
               );
             })}
@@ -273,20 +329,22 @@ export default function LogisticsOverview() {
         </div>
 
         {/* INDUSTRIES */}
-        <div className="rj-industries-section rj-services-section ">
+        <div className="rj-industries-section rj-services-section">
+
           <div className="rj-block-heading">
             <div>
-                <div className="section-title__tagline-box">
-                        
-                        <h6 className="section-title__tagline">OUR INDUSTRY FOCUS</h6>
-                        
-                    </div>
-                     <h3 className="section-title__title">
-                        Industries We 
-                            <span> Serve</span>
-                    </h3>
-              
+              <div className="section-title__tagline-box">
+                <h6 className="section-title__tagline">
+                  OUR INDUSTRY FOCUS
+                </h6>
+              </div>
+
+              <h3 className="section-title__title">
+                Industries We
+                <span> Serve</span>
+              </h3>
             </div>
+
             <span className="rj-block-number">03 / INDUSTRIES</span>
           </div>
 
@@ -305,6 +363,7 @@ export default function LogisticsOverview() {
                   </div>
 
                   <h4>{industry.title}</h4>
+
                   <p>{industry.description}</p>
 
                   <div className="rj-industry-line" />
@@ -314,46 +373,43 @@ export default function LogisticsOverview() {
           </div>
         </div>
 
-       
-{/* Fleet & Infrastructure */}
+        {/* FLEET & INFRASTRUCTURE */}
+        <div className="rj-values-section rj-fleet-section">
 
-<div className="rj-values-section rj-fleet-section">
+          <div className="rj-block-heading">
+            <div>
+              <h3 className="section-title__title">
+                <span>Fleet & Infrastructure</span>
+              </h3>
+            </div>
 
-  <div className="rj-block-heading">
-    <div>
-      <h3 className="section-title__title">
-       <span>Fleet & Infrastructure</span>
-      </h3>
-    </div>
-
-    <span className="rj-block-number">
-      04 / INFRASTRUCTURE
-    </span>
-  </div>
-
-  <div className="rj-fleet-grid">
-    {fleetinfrastructure.map((item, index) => {
-      const Icon = item.icon;
-
-      return (
-        <div className="rj-fleet-card" key={item.title}>
-
-          <div className="rj-fleet-icon">
-            <Icon size={25} strokeWidth={1.8} />
+            <span className="rj-block-number">
+              04 / INFRASTRUCTURE
+            </span>
           </div>
 
-          <div className="rj-fleet-content">
-            <h4>{item.title}</h4>
-            <p>{item.description}</p>
+          <div className="rj-fleet-grid">
+            {fleetinfrastructure.map((item) => {
+              const Icon = item.icon;
+
+              return (
+                <div className="rj-fleet-card" key={item.title}>
+
+                  <div className="rj-fleet-icon">
+                    <Icon size={25} strokeWidth={1.8} />
+                  </div>
+
+                  <div className="rj-fleet-content">
+                    <h4>{item.title}</h4>
+                    <p>{item.description}</p>
+                  </div>
+
+                </div>
+              );
+            })}
           </div>
 
         </div>
-      );
-    })}
-  </div>
-
-</div>
-
 
       </div>
     </section>
