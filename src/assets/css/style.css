@@ -23074,3 +23074,442 @@ body {
     animation: none !important;
   }
 }
+
+
+
+
+
+
+
+
+/* ==========================================
+   WHATSAPP FLOATING BUTTON
+========================================== */
+
+.whatsapp-widget {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* WhatsApp Icon */
+
+.whatsapp-float {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #25D366;
+    color: #ffffff;
+    font-size: 24px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+    animation: whatsappPulse 2s infinite;
+}
+
+.whatsapp-float:hover {
+    background: #1ebe5d;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.35);
+}
+
+/* Tooltip */
+
+.whatsapp-tooltip {
+    position: absolute;
+    left: 55px;
+    bottom: 50%;
+    transform: translateY(50%);
+    background: #ffffff;
+    color: #222222;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 5px;
+    white-space: nowrap;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.whatsapp-widget:hover .whatsapp-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Pulse Animation */
+
+@keyframes whatsappPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 9px rgba(37, 211, 102, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 991px) {
+    .whatsapp-widget {
+        left: 18px;
+        bottom: 18px;
+    }
+
+    .whatsapp-float {
+        width: 42px;
+        height: 42px;
+        font-size: 22px;
+    }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+    .whatsapp-widget {
+        left: 15px;
+        bottom: 15px;
+    }
+
+    .whatsapp-float {
+        width: 40px;
+        height: 40px;
+        font-size: 21px;
+    }
+
+    .whatsapp-tooltip {
+        display: none;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+    .whatsapp-widget {
+        left: 12px;
+        bottom: 12px;
+    }
+
+    .whatsapp-float {
+        width: 38px;
+        height: 38px;
+        font-size: 20px;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .whatsapp-float {
+        animation: none;
+        transition: none;
+    }
+}
+
+/* Smooth WhatsApp Bounce Animation */
+
+.whatsapp-float {
+    animation: whatsappSmoothBounce 2.5s ease-in-out infinite;
+    transform-origin: center bottom;
+}
+
+@keyframes whatsappSmoothBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    15% {
+        transform: translateY(-7px);
+    }
+
+    30% {
+        transform: translateY(0);
+    }
+
+    45% {
+        transform: translateY(-4px);
+    }
+
+    60% {
+        transform: translateY(0);
+    }
+}
+
+/* Stop animation on hover */
+.whatsapp-float:hover {
+    animation-play-state: paused;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .whatsapp-float {
+        animation: none;
+    }
+}
+
+
+
+
+
+/* ==========================================
+   RJ LOGISTICS ENQUIRY POPUP
+========================================== */
+
+.rj-enquiry-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(5, 24, 29, 0.75);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    animation: rjOverlayFade 0.35s ease;
+}
+
+.rj-enquiry-popup {
+    position: relative;
+    width: 100%;
+    max-width: 490px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 35px 38px 22px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.25);
+    animation: rjPopupEnter 0.45s ease;
+}
+
+.rj-enquiry-close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 50%;
+    background: #f1f3f4;
+    color: #123e49;
+    font-size: 26px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.rj-enquiry-close:hover {
+    background: #123e49;
+    color: #fff;
+}
+
+.rj-enquiry-header {
+    margin-bottom: 23px;
+    text-align: center;
+}
+
+.rj-enquiry-label {
+    display: inline-block;
+    margin-bottom: 9px;
+    color: #ed7900;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.rj-enquiry-header h2 {
+    margin: 0 0 9px;
+    color: #123e49;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.rj-enquiry-header p {
+    margin: 0;
+    color: #747d81;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.rj-enquiry-form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.rj-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.rj-form-group label {
+    color: #123e49;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.rj-form-group input,
+.rj-form-group textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #dfe5e7;
+    border-radius: 5px;
+    outline: none;
+    background: #fff;
+    color: #263238;
+    font-family: inherit;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.rj-form-group input {
+    height: 43px;
+}
+
+.rj-form-group textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.rj-form-group input:focus,
+.rj-form-group textarea:focus {
+    border-color: #ed7900;
+    box-shadow: 0 0 0 3px rgba(237, 121, 0, 0.1);
+}
+
+.rj-enquiry-submit {
+    width: 100%;
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 3px;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 5px;
+    background: #ed7900;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.rj-enquiry-submit:hover {
+    background: #123e49;
+}
+
+.rj-enquiry-submit span {
+    font-size: 19px;
+}
+
+.rj-enquiry-footer {
+    margin-top: 18px;
+    padding-top: 13px;
+    border-top: 1px solid #edf0f1;
+    color: #929b9f;
+    font-size: 10px;
+    text-align: center;
+}
+
+.rj-enquiry-success {
+    padding: 25px 10px;
+    text-align: center;
+}
+
+.rj-success-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: #e7f7ed;
+    color: #219653;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.rj-enquiry-success h3 {
+    margin: 0 0 8px;
+    color: #123e49;
+    font-size: 23px;
+}
+
+.rj-enquiry-success p {
+    margin: 0;
+    color: #747d81;
+    font-size: 13px;
+}
+
+@keyframes rjOverlayFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes rjPopupEnter {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .rj-enquiry-popup {
+        max-width: 460px;
+        padding: 32px 28px 20px;
+    }
+
+    .rj-enquiry-header h2 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 480px) {
+    .rj-enquiry-overlay {
+        padding: 12px;
+    }
+
+    .rj-enquiry-popup {
+        max-width: 100%;
+        max-height: 92vh;
+        padding: 32px 19px 18px;
+    }
+
+    .rj-enquiry-header h2 {
+        font-size: 21px;
+    }
+
+    .rj-enquiry-form {
+        gap: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rj-enquiry-overlay,
+    .rj-enquiry-popup {
+        animation: none;
+    }
+}

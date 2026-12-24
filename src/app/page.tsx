@@ -20,6 +20,7 @@ import WhyChooseOne from '@/features/home-one/WhyChooseOne';
 import React from 'react';
 import ServicesTwo from '@/features/home-one/ServicesTwo';
 import TestimonialTwo from '@/features/home-one/TestimonialTwo';
+import EnquiryPopup from '@/components/EnquiryPopup';
 
 const page = () => {
   return (
@@ -46,6 +47,7 @@ const page = () => {
       <BrandOne /> */}
       <FooterOne />
       <StrickyHeader />
+       <EnquiryPopup />
     </div>
   );
 };
