@@ -217,11 +217,11 @@ export default function TeamOne() {
                                                 <Image
                                                     src={member.image}
                                                     width={300}
-                                                    height={320}
+                                                    height={270}
                                                     alt={member.name}
                                                     style={{
                                                         width: "100%",
-                                                        height: "320px",
+                                                        height: "270px",
                                                         objectFit: "cover",
                                                     }}
                                                 />
